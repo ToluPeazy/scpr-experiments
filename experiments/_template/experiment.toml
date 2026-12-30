@@ -1,0 +1,32 @@
+# Copy this folder to experiments/<paper>/<number>_<short_name>, fill in every line, then run: python reproduce.py docs
+title = "What is studied, in a few words"
+paper = "Paper, section or table"
+status = "Final, or what is still missing"
+question = """
+The question that the experiment answers, in one or two sentences.
+"""
+time = "how long all steps take"
+machine = "the machine behind the stored results"
+check = "python check.py"
+checks = "says what the quick check does and how long it takes."
+times = ["seconds"]                 # columns that change from run to run; compare leaves them out
+expect = [
+  "The numbers that a reader should get, as the paper quotes them.",
+]
+limits = [
+  "What the result does not show, and what cannot be repeated exactly.",
+]
+
+[places]                            # what the reader has to fetch; use as {ARCHIVE} in a command
+ARCHIVE = "what it is, with a DOI or a versioned address"
+
+[data]                              # files in this repository that the steps read
+"data/..." = "what it holds and where it came from"
+
+[[steps]]
+what = "One thing that happens"
+run = ["python script.py {ARCHIVE} --out new"]
+makes = ["results/runs.csv"]
+# by_hand = true                    for a step that a person does, such as a download
+# timed = true                      if the file holds times or depends on them
+# note = "What to know before or after"
