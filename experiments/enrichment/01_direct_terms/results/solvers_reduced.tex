@@ -1,0 +1,13 @@
+% Reasons chosen (median seconds). * proved optimal.
+\begin{tabular}{lrrrr}
+\hline
+ & Lung & Cervical & Colitis & Kidney \\
+\hline
+Compact IP (HiGHS) & 1970$^{*}$ (9.01) & 4071$^{*}$ (1.83) & 1850$^{*}$ (1.68) & 1745$^{*}$ (2.87) \\
+Chained IP (HiGHS) & 1970$^{*}$ (17.71) & 4071$^{*}$ (4.30) & 1850$^{*}$ (3.60) & 1745$^{*}$ (6.69) \\
+Partial MaxSAT (Z3) & 1970$^{*}$ (20.82) & 4071$^{*}$ (12.91) & 1850$^{*}$ (6.57) & 1745$^{*}$ (9.13) \\
+SAT (Z3) & time limit & time limit & time limit & time limit \\
+Greedy (thesis) & no cover & no cover & no cover & no cover \\
+Greedy by pairs & 1972 (0.62) & 4078 (0.78) & 1851 (0.12) & 1747 (0.35) \\
+\hline
+\end{tabular}

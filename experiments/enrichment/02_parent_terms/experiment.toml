@@ -1,0 +1,45 @@
+title = "Enrichment with parent terms: the optimal term sets"
+paper = "Functional enrichment, all tables"
+status = "Optima final. The table with a charge per term waits for a longer run, and the solving times for one named machine"
+question = """
+A gene annotated to a GO term also belongs to every term above it. With annotations passed up along `is_a` and `part_of`, which set of terms covers all listed genes and brings in the fewest other genes?
+"""
+time = "about 7 minutes for steps 1 and 2; up to 16 hours for step 3; several hours for step 4"
+machine = "shared two-core cloud machine"
+check = "python check.py"
+checks = "builds all four instances again, tests the stored term sets and solves colitis again. About 20 seconds."
+times = ["seconds", "lower_bound", "ortools", "python", "machine", "limit", "go_ids", "single_gene_terms"]
+expect = [
+  "Other genes and terms at the optimum: lung 3,910 and 62, cervical 5,771 and 55, colitis 3,297 and 40, kidney 2,773 and 58.",
+  "Terms before the reduction, after Rules 1 and 2, and after the bound: lung 1,692, 622, 596; cervical 1,678, 766, 690; colitis 1,390, 507, 232; kidney 1,869, 616, 575.",
+  "Each result line has a checksum of its instance. It must match on any machine.",
+]
+limits = [
+  "An optimum need not be unique. On the lung list two runs gave different sets of 62 terms with the same 3,910 other genes, so compare the counts and not the terms.",
+  "Four gene lists, all from one paper.",
+  "The provisional charge table in the draft came from a trial run of three minutes per case and is not stored here.",
+]
+
+[data]
+"data/enrichment/source/" = "the source files of 00_sources"
+
+[[steps]]
+what = "Build the instances, reduce them and solve them to a proved optimum with CP-SAT"
+run = ["python solve.py --limit 600 --out new"]
+makes = ["results/optimum.jsonl"]
+
+[[steps]]
+what = "Make the tables"
+run = ["python make_tables.py --out new"]
+makes = ["results/instances.tex", "results/optima.tex", "results/terms.tex"]
+note = "terms.tex names the terms of one optimal set. Another optimal set gives another list."
+
+[[steps]]
+what = "Solve again with a charge of 10, 25, 50 and 100 for each term, then make the tables again"
+run = ["python solve.py --charges 10 25 50 100 --limit 3600 --out new", "python make_tables.py --out new"]
+note = "Not run yet. It writes charges.jsonl and charges.tex, which have no stored version. Safe to stop and start again: finished rows are skipped."
+
+[[steps]]
+what = "Time CP-SAT and HiGHS, with and without the reduction"
+run = ["python time_solvers.py --out new"]
+note = "Not run yet on one named machine, so nothing is stored. It writes times.jsonl: three repeats with the reduction, at most 30 minutes each, and one run without it, at most 10 minutes. CP-SAT uses eight workers and starts from the greedy answer; HiGHS uses one thread and starts from nothing."

@@ -1,0 +1,8 @@
+# Every setting that affects a result. Change it here, not in the scripts.
+data = "direct_terms"     # folder in data/enrichment
+instances = ["lung", "cervical", "colitis", "kidney"]
+solvers = ["compact_ip", "chained_ip", "maxsat", "sat", "greedy", "greedy_pairs"]
+reduced = [false, true]
+limit_s = 60.0          # per run, reduction included
+repeats = 1             # raise this before quoting any time in the paper
+seed = 20261229

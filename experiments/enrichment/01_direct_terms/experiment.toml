@@ -1,0 +1,46 @@
+title = "Enrichment with direct annotations only"
+paper = "Functional enrichment, earlier draft; kept for comparison"
+status = "Sizes and optima final. Times provisional: one repeat on a shared cloud machine"
+question = """
+With each gene annotated only to the GO terms that name it directly, what are the optimal term sets for the four gene lists, and which exact methods find them within 60 seconds? The current draft uses parent terms instead (02_parent_terms).
+"""
+time = "about 15 minutes"
+machine = "shared two-core cloud machine"
+check = "python check.py"
+checks = "builds the four instances again, tests all stored answers and makes the tables again. A second."
+times = ["time", "reduction_s", "solve_s", "commit", "environment", "in_every_optimal_set"]
+expect = [
+  "Fewest other genes: lung 1,970, cervical 4,071, colitis 1,850, kidney 1,745.",
+  "Every run that proves an optimum gives these numbers, with and without the reduction.",
+]
+limits = [
+  "Direct annotations miss genes that are annotated only to a more specific term.",
+  "One repeat for each run. Raise `repeats` in config.toml before quoting any time.",
+  "Several term sets can tie, so another solver version may name different terms with the same counts.",
+]
+
+[data]
+"data/enrichment/source/" = "the source files of 00_sources"
+"data/enrichment/direct_terms/" = "the four instances, made by step 1"
+
+[[steps]]
+what = "Build the instances and compare them with the stored ones"
+run = ["python build_instances.py --check"]
+
+[[steps]]
+what = "Run six solvers on each instance, whole and reduced"
+run = ["python run.py config.toml --out new"]
+makes = ["results/runs.jsonl"]
+timed = true
+
+[[steps]]
+what = "Make the tables"
+run = ["python make_tables.py ../../../data/enrichment/direct_terms/summary.json --out new"]
+makes = ["results/reduction.tex", "results/solvers_whole.tex", "results/solvers_reduced.tex"]
+timed = true
+
+[[steps]]
+what = "List the GO terms behind each optimum"
+run = ["python select_terms.py --out new"]
+makes = ["results/selected_terms.csv"]
+note = "`--ties` also finds out whether a term is in every optimal set. That takes about an hour and fills the last column, which compare leaves out."
