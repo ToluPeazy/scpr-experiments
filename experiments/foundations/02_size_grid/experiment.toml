@@ -1,5 +1,5 @@
 title = "The size grid: exact solvers with and without the reduction"
-paper = "Foundations, Stage 2 (Table 3)"
+paper = "Foundations, Stage 2 (Table 3, Figure 2)"
 status = "Final"
 question = """
 How many instances of the thesis size grid can three exact solvers settle in 60 seconds, and how many more after the reduction? The instances have up to several thousand elements, reasons and pairs.
@@ -49,3 +49,9 @@ what = "Make the table"
 run = ["python make_table.py --out new"]
 makes = ["results/table.tex"]
 timed = true
+
+[[steps]]
+what = "Draw which instances the integer program solves (Figure 2)"
+run = ["python make_figure.py --out new"]
+makes = ["results/figure.pdf"]
+note = "Needs matplotlib. Draws from runs.csv and repeats.csv."

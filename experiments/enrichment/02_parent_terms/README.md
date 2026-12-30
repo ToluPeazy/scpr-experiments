@@ -51,6 +51,16 @@ python time_solvers.py --out new
 
 Not run yet on one named machine, so nothing is stored. It writes times.jsonl: three repeats with the reduction, at most 30 minutes each, and one run without it, at most 10 minutes. CP-SAT uses eight workers and starts from the greedy answer; HiGHS uses one thread and starts from nothing.
 
+**5. Draw the size of each instance (Figure 1) and the terms of the optimal sets (Figure 2)**
+
+```
+python make_figures.py --out new
+```
+
+Makes [`reduction.pdf`](results/reduction.pdf), [`selected.pdf`](results/selected.pdf).
+
+Needs matplotlib. Draws from optimum.jsonl.
+
 All steps in one go, from the top folder: `python reproduce.py run enrichment/02_parent_terms`, then `python reproduce.py compare enrichment/02_parent_terms`.
 
 ## What you should see
@@ -71,4 +81,4 @@ All steps in one go, from the top folder: `python reproduce.py run enrichment/02
 
 ## Files
 
-[`check.py`](check.py), [`make_tables.py`](make_tables.py), [`solve.py`](solve.py), [`time_solvers.py`](time_solvers.py). `reproduce.py docs` writes this page from [`experiment.toml`](experiment.toml); change that file, not this one.
+[`check.py`](check.py), [`make_figures.py`](make_figures.py), [`make_tables.py`](make_tables.py), [`solve.py`](solve.py), [`time_solvers.py`](time_solvers.py). `reproduce.py docs` writes this page from [`experiment.toml`](experiment.toml); change that file, not this one.

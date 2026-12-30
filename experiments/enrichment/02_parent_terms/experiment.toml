@@ -43,3 +43,9 @@ note = "Not run yet. It writes charges.jsonl and charges.tex, which have no stor
 what = "Time CP-SAT and HiGHS, with and without the reduction"
 run = ["python time_solvers.py --out new"]
 note = "Not run yet on one named machine, so nothing is stored. It writes times.jsonl: three repeats with the reduction, at most 30 minutes each, and one run without it, at most 10 minutes. CP-SAT uses eight workers and starts from the greedy answer; HiGHS uses one thread and starts from nothing."
+
+[[steps]]
+what = "Draw the size of each instance (Figure 1) and the terms of the optimal sets (Figure 2)"
+run = ["python make_figures.py --out new"]
+makes = ["results/reduction.pdf", "results/selected.pdf"]
+note = "Needs matplotlib. Draws from optimum.jsonl."

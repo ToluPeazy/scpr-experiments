@@ -1,5 +1,5 @@
 title = "The reduction on instances from CDCAC"
-paper = "Foundations, Stage 4 (Table 5)"
+paper = "Foundations, Stage 4 (Table 5, Figure 4)"
 status = "Final"
 question = """
 How many of the covering problems that arise inside CDCAC do Rules 1 and 2 settle without a solver, and how close does cheap pruning come to the optimum on them?
@@ -29,3 +29,9 @@ what = "Reduce every instance under each rule and both, and make the table"
 run = ["python make_table.py --out new"]
 makes = ["results/counts.json", "results/table.tex"]
 note = "Reads the reasons used by cvc5, pruned and optimal from smt/02_cvc5_set/results/sizes_first.csv, which step 5 of that experiment makes."
+
+[[steps]]
+what = "Draw the share of instances settled, by size (Figure 4)"
+run = ["python make_figure.py --out new"]
+makes = ["results/figure.pdf"]
+note = "Needs matplotlib. The intervals draw whole benchmark files with replacement, 2,000 times, from a fixed seed."

@@ -1,6 +1,6 @@
 # The size grid: exact solvers with and without the reduction
 
-**Used in:** Foundations, Stage 2 (Table 3)  
+**Used in:** Foundations, Stage 2 (Table 3, Figure 2)  
 **Status:** Final
 
 How many instances of the thesis size grid can three exact solvers settle in 60 seconds, and how many more after the reduction? The instances have up to several thousand elements, reasons and pairs.
@@ -51,6 +51,16 @@ python make_table.py --out new
 
 Makes [`table.tex`](results/table.tex).
 
+**5. Draw which instances the integer program solves (Figure 2)**
+
+```
+python make_figure.py --out new
+```
+
+Makes [`figure.pdf`](results/figure.pdf).
+
+Needs matplotlib. Draws from runs.csv and repeats.csv.
+
 All steps in one go, from the top folder: `python reproduce.py run foundations/02_size_grid --set ARCHIVE_ZIP=...`, then `python reproduce.py compare foundations/02_size_grid`.
 
 ## What you should see
@@ -71,4 +81,4 @@ All steps in one go, from the top folder: `python reproduce.py run foundations/0
 
 ## Files
 
-[`check.py`](check.py), [`make_table.py`](make_table.py), [`pack_grid.py`](pack_grid.py), [`run_grid.py`](run_grid.py). `reproduce.py docs` writes this page from [`experiment.toml`](experiment.toml); change that file, not this one.
+[`check.py`](check.py), [`make_figure.py`](make_figure.py), [`make_table.py`](make_table.py), [`pack_grid.py`](pack_grid.py), [`run_grid.py`](run_grid.py). `reproduce.py docs` writes this page from [`experiment.toml`](experiment.toml); change that file, not this one.

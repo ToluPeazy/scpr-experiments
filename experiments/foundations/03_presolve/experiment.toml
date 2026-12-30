@@ -1,5 +1,5 @@
 title = "The reduction against the presolve of a modern solver"
-paper = "Foundations, Stage 3 (Table 4)"
+paper = "Foundations, Stage 3 (Table 4, Figure 3)"
 status = "Final"
 question = """
 HiGHS simplifies every model before it solves it. Do Rules 1 and 2 still save time on top of that?
@@ -31,3 +31,9 @@ makes = ["results/runs.csv"]
 [[steps]]
 what = "Print the summary quoted in the paper"
 run = ["python run_presolve.py --summary --out new"]
+
+[[steps]]
+what = "Draw the speed-up on each instance (Figure 3)"
+run = ["python make_figure.py --out new"]
+makes = ["results/figure.pdf"]
+note = "Needs matplotlib. Draws from runs.csv."

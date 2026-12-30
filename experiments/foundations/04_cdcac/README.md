@@ -1,6 +1,6 @@
 # The reduction on instances from CDCAC
 
-**Used in:** Foundations, Stage 4 (Table 5)  
+**Used in:** Foundations, Stage 4 (Table 5, Figure 4)  
 **Status:** Final
 
 How many of the covering problems that arise inside CDCAC do Rules 1 and 2 settle without a solver, and how close does cheap pruning come to the optimum on them?
@@ -27,6 +27,16 @@ Makes [`counts.json`](results/counts.json), [`table.tex`](results/table.tex).
 
 Reads the reasons used by cvc5, pruned and optimal from smt/02_cvc5_set/results/sizes_first.csv, which step 5 of that experiment makes.
 
+**2. Draw the share of instances settled, by size (Figure 4)**
+
+```
+python make_figure.py --out new
+```
+
+Makes [`figure.pdf`](results/figure.pdf).
+
+Needs matplotlib. The intervals draw whole benchmark files with replacement, 2,000 times, from a fixed seed.
+
 All steps in one go, from the top folder: `python reproduce.py run foundations/04_cdcac`, then `python reproduce.py compare foundations/04_cdcac`.
 
 ## What you should see
@@ -48,4 +58,4 @@ All steps in one go, from the top folder: `python reproduce.py run foundations/0
 
 ## Files
 
-[`check.py`](check.py), [`make_table.py`](make_table.py). `reproduce.py docs` writes this page from [`experiment.toml`](experiment.toml); change that file, not this one.
+[`check.py`](check.py), [`make_figure.py`](make_figure.py), [`make_table.py`](make_table.py). `reproduce.py docs` writes this page from [`experiment.toml`](experiment.toml); change that file, not this one.

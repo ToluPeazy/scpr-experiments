@@ -1,6 +1,6 @@
 # The reduction against the presolve of a modern solver
 
-**Used in:** Foundations, Stage 3 (Table 4)  
+**Used in:** Foundations, Stage 3 (Table 4, Figure 3)  
 **Status:** Final
 
 HiGHS simplifies every model before it solves it. Do Rules 1 and 2 still save time on top of that?
@@ -30,6 +30,16 @@ Makes [`runs.csv`](results/runs.csv).
 python run_presolve.py --summary --out new
 ```
 
+**3. Draw the speed-up on each instance (Figure 3)**
+
+```
+python make_figure.py --out new
+```
+
+Makes [`figure.pdf`](results/figure.pdf).
+
+Needs matplotlib. Draws from runs.csv.
+
 All steps in one go, from the top folder: `python reproduce.py run foundations/03_presolve`, then `python reproduce.py compare foundations/03_presolve`.
 
 ## What you should see
@@ -50,4 +60,4 @@ All steps in one go, from the top folder: `python reproduce.py run foundations/0
 
 ## Files
 
-[`check.py`](check.py), [`first_version.py`](first_version.py), [`run_presolve.py`](run_presolve.py). `reproduce.py docs` writes this page from [`experiment.toml`](experiment.toml); change that file, not this one.
+[`check.py`](check.py), [`first_version.py`](first_version.py), [`make_figure.py`](make_figure.py), [`run_presolve.py`](run_presolve.py). `reproduce.py docs` writes this page from [`experiment.toml`](experiment.toml); change that file, not this one.
