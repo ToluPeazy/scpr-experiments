@@ -1,6 +1,6 @@
 # 500 small instances: the reduction and the saved answers
 
-**Used in:** Foundations, Stage 1 (Table 1)  
+**Used in:** Foundations, Stage 1 (Tables 1 and 2)  
 **Status:** Final
 
 How were the 500 small random instances of the thesis made, how much do Rules 1 and 2 remove from them, do they keep the optimum, and are the answers that the thesis saved for eight solvers correct?

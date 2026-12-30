@@ -1,6 +1,6 @@
 # The size grid: exact solvers with and without the reduction
 
-**Used in:** Foundations, Stage 2 (Table 2)  
+**Used in:** Foundations, Stage 2 (Table 3)  
 **Status:** Final
 
 How many instances of the thesis size grid can three exact solvers settle in 60 seconds, and how many more after the reduction? The instances have up to several thousand elements, reasons and pairs.

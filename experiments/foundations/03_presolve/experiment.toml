@@ -1,5 +1,5 @@
 title = "The reduction against the presolve of a modern solver"
-paper = "Foundations, Stage 3"
+paper = "Foundations, Stage 3 (Table 4)"
 status = "Final"
 question = """
 HiGHS simplifies every model before it solves it. Do Rules 1 and 2 still save time on top of that?

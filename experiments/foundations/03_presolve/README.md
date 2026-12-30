@@ -1,6 +1,6 @@
 # The reduction against the presolve of a modern solver
 
-**Used in:** Foundations, Stage 3  
+**Used in:** Foundations, Stage 3 (Table 4)  
 **Status:** Final
 
 HiGHS simplifies every model before it solves it. Do Rules 1 and 2 still save time on top of that?
