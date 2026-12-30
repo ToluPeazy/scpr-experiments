@@ -1,0 +1,17 @@
+domain,used,smtlib_2024_file
+QF_NRA_1,yes,UltimateAutomizer/InVarSynth_MonadicInvariant01.bpl_Iteration1_0.smt2
+QF_NRA_2,yes,zankl/matrix-2-all-27.smt2
+QF_NRA_3,yes,meti-tarski/sqrt/problem/13/sqrt-problem-13-chunk-0024.smt2
+QF_NRA_4,yes,LassoRanker/SV-COMP/LarrazOliverasRodriguez-CarbonellRubio-2013FMCAD-Fig1_true-termination.c_Iteration2_Loop_2-pieceTemplate.smt2
+QF_NRA_5,yes,kissing/kissing_4_6.smt2
+QF_NRA_6,no,hycomp/simple_ballistics_reach.01.seq_lazy_global_7.smt2
+QF_NRA_7,yes,hong/hong_7.smt2
+QF_NRA_8,yes,20240407-pPDA-Chiari-Pontiggia-Winkler/past/sqrt2by2_bern_PRAY.smt2
+QF_NRA_9,yes,20220314-Uncu/Rational_Function_Proof_Calls_With_Disjunctive_Denominator_Simplifications/DDC_ProveIneq_Mitrinovic_8_8.smt2
+QF_NRA_10,yes,20211101-Geogebra/Triangle-SymmHomPoly_3-3-1.smt2
+QF_NRA_11,no,20200911-Pine/1599122165894911000.smt2
+QF_NRA_12,yes,20180501-Economics-Mulligan/MulliganEconomicsModel1001e.smt2
+QF_NRA_13,yes,20170501-Heizmann-UltimateInvariantSynthesis/standard_init9_ground.i_3_2_2.bpl_1.smt2
+QF_NRA_14,yes,20161105-Sturm-MGC/mgc_10.smt2
+QF_NRA_15,no,20161105-Sturm-MBO/mbo_E17E21.smt2
+QF_NRA_16,no,2019-ezsmt/reverseFolding/15-reverse_folding-0-0.smt2

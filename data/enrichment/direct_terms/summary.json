@@ -1,0 +1,37 @@
+{
+ "lung": {
+  "listed": 81,
+  "covered": 79,
+  "not_annotated": [
+   "MFSD11",
+   "ZFR"
+  ],
+  "reasons": 14853,
+  "pairs": 570
+ },
+ "cervical": {
+  "listed": 94,
+  "covered": 94,
+  "not_annotated": [],
+  "reasons": 14596,
+  "pairs": 608
+ },
+ "colitis": {
+  "listed": 56,
+  "covered": 56,
+  "not_annotated": [],
+  "reasons": 14128,
+  "pairs": 434
+ },
+ "kidney": {
+  "listed": 85,
+  "covered": 82,
+  "not_annotated": [
+   "MUC15",
+   "RASL11B",
+   "TCEAL2"
+  ],
+  "reasons": 13876,
+  "pairs": 664
+ }
+}

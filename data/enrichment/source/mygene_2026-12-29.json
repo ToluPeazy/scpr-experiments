@@ -1,0 +1,2733 @@
+{
+ "lung": {
+  "geo_accession": "GSE4115",
+  "listed": [
+   "SLC5A1",
+   "PRUNE",
+   "ATP8B1",
+   "NSUN3",
+   "HDGFRP3",
+   "STK38",
+   "AGPS",
+   "TRIM36",
+   "DCLRE1C",
+   "BTD",
+   "RPL35A",
+   "SOX9",
+   "DND1",
+   "C6",
+   "TSR1",
+   "NNT",
+   "ZNF160",
+   "TFE3",
+   "HTRA1",
+   "ADH6",
+   "PDE8B",
+   "ZNF611",
+   "U2AF2",
+   "ECD",
+   "TMEM110",
+   "GOSR2",
+   "GTF2H3",
+   "SUGP2",
+   "MOCS2",
+   "PPP2R2D",
+   "RPL18",
+   "P2RX4",
+   "NEDD9",
+   "SLC4A4",
+   "ADK",
+   "PGF",
+   "CRY1",
+   "EXT2",
+   "NOTCH2NL",
+   "EIF2B3",
+   "CORO2A",
+   "FGF14",
+   "DMD",
+   "DLAT",
+   "DIP2A",
+   "USP46",
+   "HAUS2",
+   "ALPK1",
+   "MAN1A2",
+   "PPM1D",
+   "CEP57",
+   "DAPP1",
+   "PRDX2",
+   "NPFFR1",
+   "STX3",
+   "LAT",
+   "FBXO9",
+   "WWC3",
+   "TGDS",
+   "ARID5A",
+   "UBQLN4",
+   "GNPDA1",
+   "RHOQ",
+   "TNFRSF1A",
+   "CPE",
+   "ODF2",
+   "PYGB",
+   "FUT8",
+   "ZFR",
+   "NUDT4",
+   "TXN",
+   "DNAJC6",
+   "MTPAP",
+   "RRAGB",
+   "ABHD17B",
+   "IL13RA1",
+   "MSH6",
+   "MYO1C",
+   "UNC93B1",
+   "MFSD11",
+   "KDELR3"
+  ],
+  "records": [
+   {
+    "query": "SLC5A1",
+    "entrezgene": "6523",
+    "symbol": "SLC5A1",
+    "type_of_gene": "protein-coding",
+    "name": "solute carrier family 5 member 1"
+   },
+   {
+    "query": "PRUNE",
+    "entrezgene": "58497",
+    "symbol": "PRUNE1",
+    "type_of_gene": "protein-coding",
+    "name": "prune exopolyphosphatase 1"
+   },
+   {
+    "query": "ATP8B1",
+    "entrezgene": "5205",
+    "symbol": "ATP8B1",
+    "type_of_gene": "protein-coding",
+    "name": "ATPase phospholipid transporting 8B1"
+   },
+   {
+    "query": "NSUN3",
+    "entrezgene": "63899",
+    "symbol": "NSUN3",
+    "type_of_gene": "protein-coding",
+    "name": "NOP2/Sun RNA methyltransferase 3"
+   },
+   {
+    "query": "HDGFRP3",
+    "entrezgene": "50810",
+    "symbol": "HDGFL3",
+    "type_of_gene": "protein-coding",
+    "name": "HDGF like 3"
+   },
+   {
+    "query": "STK38",
+    "entrezgene": "11329",
+    "symbol": "STK38",
+    "type_of_gene": "protein-coding",
+    "name": "serine/threonine kinase 38"
+   },
+   {
+    "query": "AGPS",
+    "entrezgene": "8540",
+    "symbol": "AGPS",
+    "type_of_gene": "protein-coding",
+    "name": "alkylglycerone phosphate synthase"
+   },
+   {
+    "query": "TRIM36",
+    "entrezgene": "55521",
+    "symbol": "TRIM36",
+    "type_of_gene": "protein-coding",
+    "name": "tripartite motif containing 36"
+   },
+   {
+    "query": "DCLRE1C",
+    "entrezgene": "64421",
+    "symbol": "DCLRE1C",
+    "type_of_gene": "protein-coding",
+    "name": "DNA cross-link repair 1C"
+   },
+   {
+    "query": "BTD",
+    "entrezgene": "686",
+    "symbol": "BTD",
+    "type_of_gene": "protein-coding",
+    "name": "biotinidase"
+   },
+   {
+    "query": "RPL35A",
+    "entrezgene": "6165",
+    "symbol": "RPL35A",
+    "type_of_gene": "protein-coding",
+    "name": "ribosomal protein L35a"
+   },
+   {
+    "query": "SOX9",
+    "entrezgene": "6662",
+    "symbol": "SOX9",
+    "type_of_gene": "protein-coding",
+    "name": "SRY-box transcription factor 9"
+   },
+   {
+    "query": "DND1",
+    "entrezgene": "373863",
+    "symbol": "DND1",
+    "type_of_gene": "protein-coding",
+    "name": "DND microRNA-mediated repression inhibitor 1"
+   },
+   {
+    "query": "C6",
+    "entrezgene": "729",
+    "symbol": "C6",
+    "type_of_gene": "protein-coding",
+    "name": "complement C6"
+   },
+   {
+    "query": "C6",
+    "entrezgene": "5688",
+    "symbol": "PSMA7",
+    "type_of_gene": "protein-coding",
+    "name": "proteasome 20S subunit alpha 7"
+   },
+   {
+    "query": "TSR1",
+    "entrezgene": "55720",
+    "symbol": "TSR1",
+    "type_of_gene": "protein-coding",
+    "name": "TSR1 ribosome maturation factor"
+   },
+   {
+    "query": "NNT",
+    "entrezgene": "23530",
+    "symbol": "NNT",
+    "type_of_gene": "protein-coding",
+    "name": "nicotinamide nucleotide transhydrogenase"
+   },
+   {
+    "query": "ZNF160",
+    "entrezgene": "90338",
+    "symbol": "ZNF160",
+    "type_of_gene": "protein-coding",
+    "name": "zinc finger protein 160"
+   },
+   {
+    "query": "TFE3",
+    "entrezgene": "7030",
+    "symbol": "TFE3",
+    "type_of_gene": "protein-coding",
+    "name": "transcription factor binding to IGHM enhancer 3"
+   },
+   {
+    "query": "HTRA1",
+    "entrezgene": "5654",
+    "symbol": "HTRA1",
+    "type_of_gene": "protein-coding",
+    "name": "HtrA serine peptidase 1"
+   },
+   {
+    "query": "ADH6",
+    "entrezgene": "130",
+    "symbol": "ADH6",
+    "type_of_gene": "protein-coding",
+    "name": "alcohol dehydrogenase 6 (class V)"
+   },
+   {
+    "query": "PDE8B",
+    "entrezgene": "8622",
+    "symbol": "PDE8B",
+    "type_of_gene": "protein-coding",
+    "name": "phosphodiesterase 8B"
+   },
+   {
+    "query": "ZNF611",
+    "entrezgene": "81856",
+    "symbol": "ZNF611",
+    "type_of_gene": "protein-coding",
+    "name": "zinc finger protein 611"
+   },
+   {
+    "query": "U2AF2",
+    "entrezgene": "11338",
+    "symbol": "U2AF2",
+    "type_of_gene": "protein-coding",
+    "name": "U2 small nuclear RNA auxiliary factor 2"
+   },
+   {
+    "query": "ECD",
+    "entrezgene": "11319",
+    "symbol": "ECD",
+    "type_of_gene": "protein-coding",
+    "name": "ecdysoneless cell cycle regulator"
+   },
+   {
+    "query": "ECD",
+    "entrezgene": "7979",
+    "symbol": "SEM1",
+    "type_of_gene": "protein-coding",
+    "name": "SEM1 26S proteasome subunit"
+   },
+   {
+    "query": "TMEM110",
+    "entrezgene": "375346",
+    "symbol": "STIMATE",
+    "type_of_gene": "protein-coding",
+    "name": "STIM activating enhancer"
+   },
+   {
+    "query": "GOSR2",
+    "entrezgene": "9570",
+    "symbol": "GOSR2",
+    "type_of_gene": "protein-coding",
+    "name": "golgi SNAP receptor complex member 2"
+   },
+   {
+    "query": "GTF2H3",
+    "entrezgene": "2967",
+    "symbol": "GTF2H3",
+    "type_of_gene": "protein-coding",
+    "name": "general transcription factor IIH subunit 3"
+   },
+   {
+    "query": "SUGP2",
+    "entrezgene": "10147",
+    "symbol": "SUGP2",
+    "type_of_gene": "protein-coding",
+    "name": "SURP and G-patch domain containing 2"
+   },
+   {
+    "query": "MOCS2",
+    "entrezgene": "4338",
+    "symbol": "MOCS2",
+    "type_of_gene": "protein-coding",
+    "name": "molybdenum cofactor synthesis 2"
+   },
+   {
+    "query": "PPP2R2D",
+    "entrezgene": "55844",
+    "symbol": "PPP2R2D",
+    "type_of_gene": "protein-coding",
+    "name": "protein phosphatase 2 regulatory subunit Bdelta"
+   },
+   {
+    "query": "RPL18",
+    "entrezgene": "6141",
+    "symbol": "RPL18",
+    "type_of_gene": "protein-coding",
+    "name": "ribosomal protein L18"
+   },
+   {
+    "query": "P2RX4",
+    "entrezgene": "5025",
+    "symbol": "P2RX4",
+    "type_of_gene": "protein-coding",
+    "name": "purinergic receptor P2X 4"
+   },
+   {
+    "query": "NEDD9",
+    "entrezgene": "4739",
+    "symbol": "NEDD9",
+    "type_of_gene": "protein-coding",
+    "name": "neural precursor cell expressed, developmentally down-regulated 9"
+   },
+   {
+    "query": "SLC4A4",
+    "entrezgene": "8671",
+    "symbol": "SLC4A4",
+    "type_of_gene": "protein-coding",
+    "name": "solute carrier family 4 member 4"
+   },
+   {
+    "query": "ADK",
+    "entrezgene": "132",
+    "symbol": "ADK",
+    "type_of_gene": "protein-coding",
+    "name": "adenosine kinase"
+   },
+   {
+    "query": "ADK",
+    "entrezgene": "203",
+    "symbol": "AK1",
+    "type_of_gene": "protein-coding",
+    "name": "adenylate kinase 1"
+   },
+   {
+    "query": "PGF",
+    "entrezgene": "5228",
+    "symbol": "PGF",
+    "type_of_gene": "protein-coding",
+    "name": "placental growth factor"
+   },
+   {
+    "query": "CRY1",
+    "entrezgene": "1407",
+    "symbol": "CRY1",
+    "type_of_gene": "protein-coding",
+    "name": "cryptochrome circadian regulator 1"
+   },
+   {
+    "query": "EXT2",
+    "entrezgene": "2132",
+    "symbol": "EXT2",
+    "type_of_gene": "protein-coding",
+    "name": "exostosin glycosyltransferase 2"
+   },
+   {
+    "query": "EXT2",
+    "entrezgene": "2133",
+    "symbol": "EXT3",
+    "type_of_gene": "unknown",
+    "name": "exostoses (multiple) 3"
+   },
+   {
+    "query": "NOTCH2NL",
+    "entrezgene": "388677",
+    "symbol": "NOTCH2NLA",
+    "type_of_gene": "protein-coding",
+    "name": "notch 2 N-terminal like A"
+   },
+   {
+    "query": "EIF2B3",
+    "entrezgene": "8891",
+    "symbol": "EIF2B3",
+    "type_of_gene": "protein-coding",
+    "name": "eukaryotic translation initiation factor 2B subunit gamma"
+   },
+   {
+    "query": "CORO2A",
+    "entrezgene": "7464",
+    "symbol": "CORO2A",
+    "type_of_gene": "protein-coding",
+    "name": "coronin 2A"
+   },
+   {
+    "query": "FGF14",
+    "entrezgene": "2259",
+    "symbol": "FGF14",
+    "type_of_gene": "protein-coding",
+    "name": "fibroblast growth factor 14"
+   },
+   {
+    "query": "DMD",
+    "entrezgene": "1756",
+    "symbol": "DMD",
+    "type_of_gene": "protein-coding",
+    "name": "dystrophin"
+   },
+   {
+    "query": "DLAT",
+    "entrezgene": "1737",
+    "symbol": "DLAT",
+    "type_of_gene": "protein-coding",
+    "name": "dihydrolipoamide S-acetyltransferase"
+   },
+   {
+    "query": "DIP2A",
+    "entrezgene": "23181",
+    "symbol": "DIP2A",
+    "type_of_gene": "protein-coding",
+    "name": "DIP2 acetate--CoA ligase A"
+   },
+   {
+    "query": "USP46",
+    "entrezgene": "64854",
+    "symbol": "USP46",
+    "type_of_gene": "protein-coding",
+    "name": "ubiquitin specific peptidase 46"
+   },
+   {
+    "query": "HAUS2",
+    "entrezgene": "55142",
+    "symbol": "HAUS2",
+    "type_of_gene": "protein-coding",
+    "name": "HAUS augmin like complex subunit 2"
+   },
+   {
+    "query": "ALPK1",
+    "entrezgene": "80216",
+    "symbol": "ALPK1",
+    "type_of_gene": "protein-coding",
+    "name": "alpha kinase 1"
+   },
+   {
+    "query": "MAN1A2",
+    "entrezgene": "10905",
+    "symbol": "MAN1A2",
+    "type_of_gene": "protein-coding",
+    "name": "mannosidase alpha class 1A member 2"
+   },
+   {
+    "query": "PPM1D",
+    "entrezgene": "8493",
+    "symbol": "PPM1D",
+    "type_of_gene": "protein-coding",
+    "name": "protein phosphatase, Mg2+/Mn2+ dependent 1D"
+   },
+   {
+    "query": "CEP57",
+    "entrezgene": "9702",
+    "symbol": "CEP57",
+    "type_of_gene": "protein-coding",
+    "name": "centrosomal protein 57"
+   },
+   {
+    "query": "DAPP1",
+    "entrezgene": "27071",
+    "symbol": "DAPP1",
+    "type_of_gene": "protein-coding",
+    "name": "dual adaptor of phosphotyrosine and 3-phosphoinositides 1"
+   },
+   {
+    "query": "PRDX2",
+    "entrezgene": "7001",
+    "symbol": "PRDX2",
+    "type_of_gene": "protein-coding",
+    "name": "peroxiredoxin 2"
+   },
+   {
+    "query": "NPFFR1",
+    "entrezgene": "64106",
+    "symbol": "NPFFR1",
+    "type_of_gene": "protein-coding",
+    "name": "neuropeptide FF receptor 1"
+   },
+   {
+    "query": "STX3",
+    "entrezgene": "6809",
+    "symbol": "STX3",
+    "type_of_gene": "protein-coding",
+    "name": "syntaxin 3"
+   },
+   {
+    "query": "LAT",
+    "entrezgene": "27040",
+    "symbol": "LAT",
+    "type_of_gene": "protein-coding",
+    "name": "linker for activation of T cells"
+   },
+   {
+    "query": "LAT",
+    "entrezgene": "83985",
+    "symbol": "SPNS1",
+    "type_of_gene": "protein-coding",
+    "name": "SPNS lysolipid transporter 1, lysophospholipid"
+   },
+   {
+    "query": "FBXO9",
+    "entrezgene": "26268",
+    "symbol": "FBXO9",
+    "type_of_gene": "protein-coding",
+    "name": "F-box protein 9"
+   },
+   {
+    "query": "WWC3",
+    "entrezgene": "55841",
+    "symbol": "WWC3",
+    "type_of_gene": "protein-coding",
+    "name": "WWC family member 3"
+   },
+   {
+    "query": "TGDS",
+    "entrezgene": "23483",
+    "symbol": "TGDS",
+    "type_of_gene": "protein-coding",
+    "name": "TDP-glucose 4,6-dehydratase"
+   },
+   {
+    "query": "ARID5A",
+    "entrezgene": "10865",
+    "symbol": "ARID5A",
+    "type_of_gene": "protein-coding",
+    "name": "AT-rich interaction domain 5A"
+   },
+   {
+    "query": "UBQLN4",
+    "entrezgene": "56893",
+    "symbol": "UBQLN4",
+    "type_of_gene": "protein-coding",
+    "name": "ubiquilin 4"
+   },
+   {
+    "query": "GNPDA1",
+    "entrezgene": "10007",
+    "symbol": "GNPDA1",
+    "type_of_gene": "protein-coding",
+    "name": "glucosamine-6-phosphate deaminase 1"
+   },
+   {
+    "query": "RHOQ",
+    "entrezgene": "23433",
+    "symbol": "RHOQ",
+    "type_of_gene": "protein-coding",
+    "name": "ras homolog family member Q"
+   },
+   {
+    "query": "TNFRSF1A",
+    "entrezgene": "7132",
+    "symbol": "TNFRSF1A",
+    "type_of_gene": "protein-coding",
+    "name": "TNF receptor superfamily member 1A"
+   },
+   {
+    "query": "CPE",
+    "entrezgene": "1363",
+    "symbol": "CPE",
+    "type_of_gene": "protein-coding",
+    "name": "carboxypeptidase E"
+   },
+   {
+    "query": "ODF2",
+    "entrezgene": "4957",
+    "symbol": "ODF2",
+    "type_of_gene": "protein-coding",
+    "name": "outer dense fiber of sperm tails 2"
+   },
+   {
+    "query": "PYGB",
+    "entrezgene": "5834",
+    "symbol": "PYGB",
+    "type_of_gene": "protein-coding",
+    "name": "glycogen phosphorylase B"
+   },
+   {
+    "query": "FUT8",
+    "entrezgene": "2530",
+    "symbol": "FUT8",
+    "type_of_gene": "protein-coding",
+    "name": "fucosyltransferase 8"
+   },
+   {
+    "query": "ZFR",
+    "entrezgene": "51663",
+    "symbol": "ZFR",
+    "type_of_gene": "protein-coding",
+    "name": "zinc finger RNA binding protein"
+   },
+   {
+    "query": "NUDT4",
+    "entrezgene": "11163",
+    "symbol": "NUDT4",
+    "type_of_gene": "protein-coding",
+    "name": "nudix hydrolase 4"
+   },
+   {
+    "query": "TXN",
+    "entrezgene": "7295",
+    "symbol": "TXN",
+    "type_of_gene": "protein-coding",
+    "name": "thioredoxin"
+   },
+   {
+    "query": "TXN",
+    "entrezgene": "25828",
+    "symbol": "TXN2",
+    "type_of_gene": "protein-coding",
+    "name": "thioredoxin 2"
+   },
+   {
+    "query": "DNAJC6",
+    "entrezgene": "9829",
+    "symbol": "DNAJC6",
+    "type_of_gene": "protein-coding",
+    "name": "DnaJ heat shock protein family (Hsp40) member C6"
+   },
+   {
+    "query": "MTPAP",
+    "entrezgene": "55149",
+    "symbol": "MTPAP",
+    "type_of_gene": "protein-coding",
+    "name": "mitochondrial poly(A) polymerase"
+   },
+   {
+    "query": "RRAGB",
+    "entrezgene": "10325",
+    "symbol": "RRAGB",
+    "type_of_gene": "protein-coding",
+    "name": "Ras related GTP binding B"
+   },
+   {
+    "query": "ABHD17B",
+    "entrezgene": "51104",
+    "symbol": "ABHD17B",
+    "type_of_gene": "protein-coding",
+    "name": "abhydrolase domain containing 17B, depalmitoylase"
+   },
+   {
+    "query": "IL13RA1",
+    "entrezgene": "3597",
+    "symbol": "IL13RA1",
+    "type_of_gene": "protein-coding",
+    "name": "interleukin 13 receptor subunit alpha 1"
+   },
+   {
+    "query": "MSH6",
+    "entrezgene": "2956",
+    "symbol": "MSH6",
+    "type_of_gene": "protein-coding",
+    "name": "mutS homolog 6"
+   },
+   {
+    "query": "MYO1C",
+    "entrezgene": "4641",
+    "symbol": "MYO1C",
+    "type_of_gene": "protein-coding",
+    "name": "myosin IC"
+   },
+   {
+    "query": "MYO1C",
+    "entrezgene": "4643",
+    "symbol": "MYO1E",
+    "type_of_gene": "protein-coding",
+    "name": "myosin IE"
+   },
+   {
+    "query": "UNC93B1",
+    "entrezgene": "81622",
+    "symbol": "UNC93B1",
+    "type_of_gene": "protein-coding",
+    "name": "unc-93B1 regulator of TLR signaling"
+   },
+   {
+    "query": "MFSD11",
+    "entrezgene": "79157",
+    "symbol": "MFSD11",
+    "type_of_gene": "protein-coding",
+    "name": "major facilitator superfamily domain containing 11"
+   },
+   {
+    "query": "KDELR3",
+    "entrezgene": "11015",
+    "symbol": "KDELR3",
+    "type_of_gene": "protein-coding",
+    "name": "KDEL endoplasmic reticulum protein retention receptor 3"
+   }
+  ]
+ },
+ "cervical": {
+  "geo_accession": "GSE9750",
+  "listed": [
+   "PITPNA",
+   "ZDHHC3",
+   "GJA1",
+   "SYNGR1",
+   "KCTD15",
+   "ESR1",
+   "AHNAK",
+   "TRPS1",
+   "CDKN2A",
+   "KANK1",
+   "KRT13",
+   "KIF18B",
+   "SYPL1",
+   "NAGK",
+   "MCM6",
+   "LMBRD1",
+   "UBE2E1",
+   "CHMP2B",
+   "SPRR3",
+   "USO1",
+   "GINS2",
+   "RPL10A",
+   "NEK2",
+   "MCM2",
+   "ZNF586",
+   "DNMT1",
+   "POLD1",
+   "RAD54L",
+   "GOLGA4",
+   "CRYL1",
+   "GINS1",
+   "RPS12",
+   "SKP1",
+   "SLC24A3",
+   "UBE2C",
+   "MAP2K4",
+   "CHAF1B",
+   "PLCD1",
+   "KNTC1",
+   "PRDM2",
+   "MCM5",
+   "ZNF415",
+   "TK1",
+   "KIF4A",
+   "KIF2C",
+   "AURKA",
+   "CAPN7",
+   "TP53AIP1",
+   "CCNF",
+   "LPAR6",
+   "SNX3",
+   "RPS6KA1",
+   "ATP6V1F",
+   "LAPTM4A",
+   "PPP2R5A",
+   "ITM2B",
+   "DUSP1",
+   "NUP62",
+   "ATP13A2",
+   "RPL29",
+   "ATP10D",
+   "CENPF",
+   "USP46",
+   "LIG1",
+   "ARHGAP10",
+   "STX7",
+   "BBOX1",
+   "KLF4",
+   "CLCA4",
+   "SPAG5",
+   "TMEM9B",
+   "DSC2",
+   "RYR1",
+   "LANCL1",
+   "SYNGR3",
+   "AVPR1B",
+   "TPX2",
+   "PSMC3IP",
+   "SASH1",
+   "MAPK10",
+   "CDC20",
+   "CDT1",
+   "CDC45",
+   "GIGYF2",
+   "TRIM13",
+   "TIMELESS",
+   "GALR3",
+   "SLC15A3",
+   "IL17RC",
+   "CDC6",
+   "CLCN3",
+   "RALB",
+   "DTL",
+   "PERP"
+  ],
+  "records": [
+   {
+    "query": "PITPNA",
+    "entrezgene": "5306",
+    "symbol": "PITPNA",
+    "type_of_gene": "protein-coding",
+    "name": "phosphatidylinositol transfer protein alpha"
+   },
+   {
+    "query": "ZDHHC3",
+    "entrezgene": "51304",
+    "symbol": "ZDHHC3",
+    "type_of_gene": "protein-coding",
+    "name": "zDHHC palmitoyltransferase 3"
+   },
+   {
+    "query": "GJA1",
+    "entrezgene": "2697",
+    "symbol": "GJA1",
+    "type_of_gene": "protein-coding",
+    "name": "gap junction protein alpha 1"
+   },
+   {
+    "query": "SYNGR1",
+    "entrezgene": "9145",
+    "symbol": "SYNGR1",
+    "type_of_gene": "protein-coding",
+    "name": "synaptogyrin 1"
+   },
+   {
+    "query": "KCTD15",
+    "entrezgene": "79047",
+    "symbol": "KCTD15",
+    "type_of_gene": "protein-coding",
+    "name": "potassium channel tetramerization domain containing 15"
+   },
+   {
+    "query": "ESR1",
+    "entrezgene": "2099",
+    "symbol": "ESR1",
+    "type_of_gene": "protein-coding",
+    "name": "estrogen receptor 1"
+   },
+   {
+    "query": "AHNAK",
+    "entrezgene": "79026",
+    "symbol": "AHNAK",
+    "type_of_gene": "protein-coding",
+    "name": "AHNAK nucleoprotein"
+   },
+   {
+    "query": "TRPS1",
+    "entrezgene": "7227",
+    "symbol": "TRPS1",
+    "type_of_gene": "protein-coding",
+    "name": "transcriptional repressor GATA binding 1"
+   },
+   {
+    "query": "CDKN2A",
+    "entrezgene": "1029",
+    "symbol": "CDKN2A",
+    "type_of_gene": "protein-coding",
+    "name": "cyclin dependent kinase inhibitor 2A"
+   },
+   {
+    "query": "KANK1",
+    "entrezgene": "23189",
+    "symbol": "KANK1",
+    "type_of_gene": "protein-coding",
+    "name": "KN motif and ankyrin repeat domains 1"
+   },
+   {
+    "query": "KRT13",
+    "entrezgene": "3860",
+    "symbol": "KRT13",
+    "type_of_gene": "protein-coding",
+    "name": "keratin 13"
+   },
+   {
+    "query": "KIF18B",
+    "entrezgene": "146909",
+    "symbol": "KIF18B",
+    "type_of_gene": "protein-coding",
+    "name": "kinesin family member 18B"
+   },
+   {
+    "query": "SYPL1",
+    "entrezgene": "6856",
+    "symbol": "SYPL1",
+    "type_of_gene": "protein-coding",
+    "name": "synaptophysin like 1"
+   },
+   {
+    "query": "NAGK",
+    "entrezgene": "55577",
+    "symbol": "NAGK",
+    "type_of_gene": "protein-coding",
+    "name": "N-acetylglucosamine kinase"
+   },
+   {
+    "query": "MCM6",
+    "entrezgene": "4175",
+    "symbol": "MCM6",
+    "type_of_gene": "protein-coding",
+    "name": "minichromosome maintenance complex component 6"
+   },
+   {
+    "query": "LMBRD1",
+    "entrezgene": "55788",
+    "symbol": "LMBRD1",
+    "type_of_gene": "protein-coding",
+    "name": "LMBR1 domain containing 1"
+   },
+   {
+    "query": "UBE2E1",
+    "entrezgene": "7324",
+    "symbol": "UBE2E1",
+    "type_of_gene": "protein-coding",
+    "name": "ubiquitin conjugating enzyme E2 E1"
+   },
+   {
+    "query": "CHMP2B",
+    "entrezgene": "25978",
+    "symbol": "CHMP2B",
+    "type_of_gene": "protein-coding",
+    "name": "charged multivesicular body protein 2B"
+   },
+   {
+    "query": "SPRR3",
+    "entrezgene": "6707",
+    "symbol": "SPRR3",
+    "type_of_gene": "protein-coding",
+    "name": "small proline rich protein 3"
+   },
+   {
+    "query": "USO1",
+    "entrezgene": "8615",
+    "symbol": "USO1",
+    "type_of_gene": "protein-coding",
+    "name": "USO1 vesicle transport factor"
+   },
+   {
+    "query": "GINS2",
+    "entrezgene": "51659",
+    "symbol": "GINS2",
+    "type_of_gene": "protein-coding",
+    "name": "GINS complex subunit 2"
+   },
+   {
+    "query": "RPL10A",
+    "entrezgene": "4736",
+    "symbol": "RPL10A",
+    "type_of_gene": "protein-coding",
+    "name": "ribosomal protein L10a"
+   },
+   {
+    "query": "NEK2",
+    "entrezgene": "4751",
+    "symbol": "NEK2",
+    "type_of_gene": "protein-coding",
+    "name": "NIMA related kinase 2"
+   },
+   {
+    "query": "MCM2",
+    "entrezgene": "4171",
+    "symbol": "MCM2",
+    "type_of_gene": "protein-coding",
+    "name": "minichromosome maintenance complex component 2"
+   },
+   {
+    "query": "MCM2",
+    "entrezgene": "4176",
+    "symbol": "MCM7",
+    "type_of_gene": "protein-coding",
+    "name": "minichromosome maintenance complex component 7"
+   },
+   {
+    "query": "ZNF586",
+    "entrezgene": "54807",
+    "symbol": "ZNF586",
+    "type_of_gene": "protein-coding",
+    "name": "zinc finger protein 586"
+   },
+   {
+    "query": "DNMT1",
+    "entrezgene": "1786",
+    "symbol": "DNMT1",
+    "type_of_gene": "protein-coding",
+    "name": "DNA methyltransferase 1"
+   },
+   {
+    "query": "POLD1",
+    "entrezgene": "5424",
+    "symbol": "POLD1",
+    "type_of_gene": "protein-coding",
+    "name": "DNA polymerase delta 1, catalytic subunit"
+   },
+   {
+    "query": "RAD54L",
+    "entrezgene": "8438",
+    "symbol": "RAD54L",
+    "type_of_gene": "protein-coding",
+    "name": "RAD54 like"
+   },
+   {
+    "query": "RAD54L",
+    "entrezgene": "546",
+    "symbol": "ATRX",
+    "type_of_gene": "protein-coding",
+    "name": "ATRX chromatin remodeler"
+   },
+   {
+    "query": "GOLGA4",
+    "entrezgene": "2803",
+    "symbol": "GOLGA4",
+    "type_of_gene": "protein-coding",
+    "name": "golgin A4"
+   },
+   {
+    "query": "CRYL1",
+    "entrezgene": "51084",
+    "symbol": "CRYL1",
+    "type_of_gene": "protein-coding",
+    "name": "crystallin lambda 1"
+   },
+   {
+    "query": "GINS1",
+    "entrezgene": "9837",
+    "symbol": "GINS1",
+    "type_of_gene": "protein-coding",
+    "name": "GINS complex subunit 1"
+   },
+   {
+    "query": "RPS12",
+    "entrezgene": "6206",
+    "symbol": "RPS12",
+    "type_of_gene": "protein-coding",
+    "name": "ribosomal protein S12"
+   },
+   {
+    "query": "RPS12",
+    "entrezgene": "6183",
+    "symbol": "MRPS12",
+    "type_of_gene": "protein-coding",
+    "name": "mitochondrial ribosomal protein S12"
+   },
+   {
+    "query": "SKP1",
+    "entrezgene": "6500",
+    "symbol": "SKP1",
+    "type_of_gene": "protein-coding",
+    "name": "S-phase kinase associated protein 1"
+   },
+   {
+    "query": "SLC24A3",
+    "entrezgene": "57419",
+    "symbol": "SLC24A3",
+    "type_of_gene": "protein-coding",
+    "name": "solute carrier family 24 member 3"
+   },
+   {
+    "query": "UBE2C",
+    "entrezgene": "11065",
+    "symbol": "UBE2C",
+    "type_of_gene": "protein-coding",
+    "name": "ubiquitin conjugating enzyme E2 C"
+   },
+   {
+    "query": "MAP2K4",
+    "entrezgene": "6416",
+    "symbol": "MAP2K4",
+    "type_of_gene": "protein-coding",
+    "name": "mitogen-activated protein kinase kinase 4"
+   },
+   {
+    "query": "CHAF1B",
+    "entrezgene": "8208",
+    "symbol": "CHAF1B",
+    "type_of_gene": "protein-coding",
+    "name": "chromatin assembly factor 1 subunit B"
+   },
+   {
+    "query": "PLCD1",
+    "entrezgene": "5333",
+    "symbol": "PLCD1",
+    "type_of_gene": "protein-coding",
+    "name": "phospholipase C delta 1"
+   },
+   {
+    "query": "KNTC1",
+    "entrezgene": "9735",
+    "symbol": "KNTC1",
+    "type_of_gene": "protein-coding",
+    "name": "kinetochore associated 1"
+   },
+   {
+    "query": "PRDM2",
+    "entrezgene": "7799",
+    "symbol": "PRDM2",
+    "type_of_gene": "protein-coding",
+    "name": "PR/SET domain 2"
+   },
+   {
+    "query": "MCM5",
+    "entrezgene": "4174",
+    "symbol": "MCM5",
+    "type_of_gene": "protein-coding",
+    "name": "minichromosome maintenance complex component 5"
+   },
+   {
+    "query": "ZNF415",
+    "entrezgene": "55786",
+    "symbol": "ZNF415",
+    "type_of_gene": "protein-coding",
+    "name": "zinc finger protein 415"
+   },
+   {
+    "query": "TK1",
+    "entrezgene": "7083",
+    "symbol": "TK1",
+    "type_of_gene": "protein-coding",
+    "name": "thymidine kinase 1"
+   },
+   {
+    "query": "KIF4A",
+    "entrezgene": "24137",
+    "symbol": "KIF4A",
+    "type_of_gene": "protein-coding",
+    "name": "kinesin family member 4A"
+   },
+   {
+    "query": "KIF2C",
+    "entrezgene": "11004",
+    "symbol": "KIF2C",
+    "type_of_gene": "protein-coding",
+    "name": "kinesin family member 2C"
+   },
+   {
+    "query": "AURKA",
+    "entrezgene": "6790",
+    "symbol": "AURKA",
+    "type_of_gene": "protein-coding",
+    "name": "aurora kinase A"
+   },
+   {
+    "query": "CAPN7",
+    "entrezgene": "23473",
+    "symbol": "CAPN7",
+    "type_of_gene": "protein-coding",
+    "name": "calpain 7"
+   },
+   {
+    "query": "TP53AIP1",
+    "entrezgene": "63970",
+    "symbol": "TP53AIP1",
+    "type_of_gene": "protein-coding",
+    "name": "tumor protein p53 regulated apoptosis inducing protein 1"
+   },
+   {
+    "query": "CCNF",
+    "entrezgene": "899",
+    "symbol": "CCNF",
+    "type_of_gene": "protein-coding",
+    "name": "cyclin F"
+   },
+   {
+    "query": "LPAR6",
+    "entrezgene": "10161",
+    "symbol": "LPAR6",
+    "type_of_gene": "protein-coding",
+    "name": "lysophosphatidic acid receptor 6"
+   },
+   {
+    "query": "SNX3",
+    "entrezgene": "8724",
+    "symbol": "SNX3",
+    "type_of_gene": "protein-coding",
+    "name": "sorting nexin 3"
+   },
+   {
+    "query": "RPS6KA1",
+    "entrezgene": "6195",
+    "symbol": "RPS6KA1",
+    "type_of_gene": "protein-coding",
+    "name": "ribosomal protein S6 kinase A1"
+   },
+   {
+    "query": "ATP6V1F",
+    "entrezgene": "9296",
+    "symbol": "ATP6V1F",
+    "type_of_gene": "protein-coding",
+    "name": "ATPase H+ transporting V1 subunit F"
+   },
+   {
+    "query": "LAPTM4A",
+    "entrezgene": "9741",
+    "symbol": "LAPTM4A",
+    "type_of_gene": "protein-coding",
+    "name": "lysosomal protein transmembrane 4 alpha"
+   },
+   {
+    "query": "PPP2R5A",
+    "entrezgene": "5525",
+    "symbol": "PPP2R5A",
+    "type_of_gene": "protein-coding",
+    "name": "protein phosphatase 2 regulatory subunit B'alpha"
+   },
+   {
+    "query": "ITM2B",
+    "entrezgene": "9445",
+    "symbol": "ITM2B",
+    "type_of_gene": "protein-coding",
+    "name": "integral membrane protein 2B"
+   },
+   {
+    "query": "DUSP1",
+    "entrezgene": "1843",
+    "symbol": "DUSP1",
+    "type_of_gene": "protein-coding",
+    "name": "dual specificity phosphatase 1"
+   },
+   {
+    "query": "DUSP1",
+    "entrezgene": "11266",
+    "symbol": "DUSP12",
+    "type_of_gene": "protein-coding",
+    "name": "dual specificity phosphatase 12"
+   },
+   {
+    "query": "NUP62",
+    "entrezgene": "23636",
+    "symbol": "NUP62",
+    "type_of_gene": "protein-coding",
+    "name": "nucleoporin 62"
+   },
+   {
+    "query": "ATP13A2",
+    "entrezgene": "23400",
+    "symbol": "ATP13A2",
+    "type_of_gene": "protein-coding",
+    "name": "ATPase cation transporting 13A2"
+   },
+   {
+    "query": "RPL29",
+    "entrezgene": "6159",
+    "symbol": "RPL29",
+    "type_of_gene": "protein-coding",
+    "name": "ribosomal protein L29"
+   },
+   {
+    "query": "ATP10D",
+    "entrezgene": "57205",
+    "symbol": "ATP10D",
+    "type_of_gene": "protein-coding",
+    "name": "ATPase phospholipid transporting 10D (putative)"
+   },
+   {
+    "query": "CENPF",
+    "entrezgene": "1063",
+    "symbol": "CENPF",
+    "type_of_gene": "protein-coding",
+    "name": "centromere protein F"
+   },
+   {
+    "query": "USP46",
+    "entrezgene": "64854",
+    "symbol": "USP46",
+    "type_of_gene": "protein-coding",
+    "name": "ubiquitin specific peptidase 46"
+   },
+   {
+    "query": "LIG1",
+    "entrezgene": "3978",
+    "symbol": "LIG1",
+    "type_of_gene": "protein-coding",
+    "name": "DNA ligase 1"
+   },
+   {
+    "query": "LIG1",
+    "entrezgene": "26018",
+    "symbol": "LRIG1",
+    "type_of_gene": "protein-coding",
+    "name": "leucine rich repeats and immunoglobulin like domains 1"
+   },
+   {
+    "query": "ARHGAP10",
+    "entrezgene": "79658",
+    "symbol": "ARHGAP10",
+    "type_of_gene": "protein-coding",
+    "name": "Rho GTPase activating protein 10"
+   },
+   {
+    "query": "ARHGAP10",
+    "entrezgene": "57584",
+    "symbol": "ARHGAP21",
+    "type_of_gene": "protein-coding",
+    "name": "Rho GTPase activating protein 21"
+   },
+   {
+    "query": "STX7",
+    "entrezgene": "8417",
+    "symbol": "STX7",
+    "type_of_gene": "protein-coding",
+    "name": "syntaxin 7"
+   },
+   {
+    "query": "BBOX1",
+    "entrezgene": "8424",
+    "symbol": "BBOX1",
+    "type_of_gene": "protein-coding",
+    "name": "gamma-butyrobetaine hydroxylase 1"
+   },
+   {
+    "query": "KLF4",
+    "entrezgene": "9314",
+    "symbol": "KLF4",
+    "type_of_gene": "protein-coding",
+    "name": "KLF transcription factor 4"
+   },
+   {
+    "query": "CLCA4",
+    "entrezgene": "22802",
+    "symbol": "CLCA4",
+    "type_of_gene": "protein-coding",
+    "name": "chloride channel accessory 4"
+   },
+   {
+    "query": "SPAG5",
+    "entrezgene": "10615",
+    "symbol": "SPAG5",
+    "type_of_gene": "protein-coding",
+    "name": "sperm associated antigen 5"
+   },
+   {
+    "query": "TMEM9B",
+    "entrezgene": "56674",
+    "symbol": "TMEM9B",
+    "type_of_gene": "protein-coding",
+    "name": "TMEM9 domain family member B"
+   },
+   {
+    "query": "DSC2",
+    "entrezgene": "1824",
+    "symbol": "DSC2",
+    "type_of_gene": "protein-coding",
+    "name": "desmocollin 2"
+   },
+   {
+    "query": "DSC2",
+    "entrezgene": "1825",
+    "symbol": "DSC3",
+    "type_of_gene": "protein-coding",
+    "name": "desmocollin 3"
+   },
+   {
+    "query": "RYR1",
+    "entrezgene": "6261",
+    "symbol": "RYR1",
+    "type_of_gene": "protein-coding",
+    "name": "ryanodine receptor 1"
+   },
+   {
+    "query": "LANCL1",
+    "entrezgene": "10314",
+    "symbol": "LANCL1",
+    "type_of_gene": "protein-coding",
+    "name": "LanC like glutathione S-transferase 1"
+   },
+   {
+    "query": "SYNGR3",
+    "entrezgene": "9143",
+    "symbol": "SYNGR3",
+    "type_of_gene": "protein-coding",
+    "name": "synaptogyrin 3"
+   },
+   {
+    "query": "AVPR1B",
+    "entrezgene": "553",
+    "symbol": "AVPR1B",
+    "type_of_gene": "protein-coding",
+    "name": "arginine vasopressin receptor 1B"
+   },
+   {
+    "query": "TPX2",
+    "entrezgene": "22974",
+    "symbol": "TPX2",
+    "type_of_gene": "protein-coding",
+    "name": "TPX2 microtubule nucleation factor"
+   },
+   {
+    "query": "PSMC3IP",
+    "entrezgene": "29893",
+    "symbol": "PSMC3IP",
+    "type_of_gene": "protein-coding",
+    "name": "PSMC3 interacting protein"
+   },
+   {
+    "query": "SASH1",
+    "entrezgene": "23328",
+    "symbol": "SASH1",
+    "type_of_gene": "protein-coding",
+    "name": "SAM and SH3 domain containing 1"
+   },
+   {
+    "query": "MAPK10",
+    "entrezgene": "5602",
+    "symbol": "MAPK10",
+    "type_of_gene": "protein-coding",
+    "name": "mitogen-activated protein kinase 10"
+   },
+   {
+    "query": "CDC20",
+    "entrezgene": "991",
+    "symbol": "CDC20",
+    "type_of_gene": "protein-coding",
+    "name": "cell division cycle 20"
+   },
+   {
+    "query": "CDT1",
+    "entrezgene": "81620",
+    "symbol": "CDT1",
+    "type_of_gene": "protein-coding",
+    "name": "chromatin licensing and DNA replication factor 1"
+   },
+   {
+    "query": "CDC45",
+    "entrezgene": "8318",
+    "symbol": "CDC45",
+    "type_of_gene": "protein-coding",
+    "name": "cell division cycle 45"
+   },
+   {
+    "query": "GIGYF2",
+    "entrezgene": "26058",
+    "symbol": "GIGYF2",
+    "type_of_gene": "protein-coding",
+    "name": "GRB10 interacting GYF protein 2"
+   },
+   {
+    "query": "TRIM13",
+    "entrezgene": "10206",
+    "symbol": "TRIM13",
+    "type_of_gene": "protein-coding",
+    "name": "tripartite motif containing 13"
+   },
+   {
+    "query": "TIMELESS",
+    "entrezgene": "8914",
+    "symbol": "TIMELESS",
+    "type_of_gene": "protein-coding",
+    "name": "timeless circadian regulator"
+   },
+   {
+    "query": "GALR3",
+    "entrezgene": "8484",
+    "symbol": "GALR3",
+    "type_of_gene": "protein-coding",
+    "name": "galanin receptor 3"
+   },
+   {
+    "query": "SLC15A3",
+    "entrezgene": "51296",
+    "symbol": "SLC15A3",
+    "type_of_gene": "protein-coding",
+    "name": "solute carrier family 15 member 3"
+   },
+   {
+    "query": "IL17RC",
+    "entrezgene": "84818",
+    "symbol": "IL17RC",
+    "type_of_gene": "protein-coding",
+    "name": "interleukin 17 receptor C"
+   },
+   {
+    "query": "CDC6",
+    "entrezgene": "990",
+    "symbol": "CDC6",
+    "type_of_gene": "protein-coding",
+    "name": "cell division cycle 6"
+   },
+   {
+    "query": "CLCN3",
+    "entrezgene": "1182",
+    "symbol": "CLCN3",
+    "type_of_gene": "protein-coding",
+    "name": "Cl-/H+ antiporter 3"
+   },
+   {
+    "query": "RALB",
+    "entrezgene": "5899",
+    "symbol": "RALB",
+    "type_of_gene": "protein-coding",
+    "name": "RAS like proto-oncogene B"
+   },
+   {
+    "query": "DTL",
+    "entrezgene": "51514",
+    "symbol": "DTL",
+    "type_of_gene": "protein-coding",
+    "name": "denticleless E3 ubiquitin protein ligase adapter"
+   },
+   {
+    "query": "PERP",
+    "entrezgene": "64065",
+    "symbol": "PERP",
+    "type_of_gene": "protein-coding",
+    "name": "p53 apoptosis effector related to PMP22"
+   }
+  ]
+ },
+ "colitis": {
+  "geo_accession": "GSE11223",
+  "listed": [
+   "PLCB3",
+   "ELL",
+   "MAPKAPK2",
+   "DOCK7",
+   "DOHH",
+   "STK25",
+   "TBXA2R",
+   "INPPL1",
+   "C6orf120",
+   "APOC1",
+   "CEP290",
+   "STK35",
+   "LARP1",
+   "GTF2H5",
+   "PPP1R14B",
+   "SBF1",
+   "DIRC2",
+   "BRD4",
+   "AXIN1",
+   "INSR",
+   "SKIV2L",
+   "PRCP",
+   "B3GALT5",
+   "TAF12",
+   "VPS52",
+   "RPS29",
+   "ZNF304",
+   "C14orf2",
+   "ITGA3",
+   "GAS6",
+   "ARF6",
+   "SPSB1",
+   "USP54",
+   "SLC2A8",
+   "GCA",
+   "CCL11",
+   "SERPINF1",
+   "FBXL12",
+   "TBC1D2B",
+   "MAN2A1",
+   "HIST1H2BN",
+   "GNB2",
+   "ACYP2",
+   "ARAF",
+   "BLVRA",
+   "HOMER3",
+   "PUS1",
+   "ACSM1",
+   "ADAL",
+   "C3orf33",
+   "GBE1",
+   "COMP",
+   "OXSR1",
+   "MVD",
+   "MLXIP",
+   "DDX6"
+  ],
+  "records": [
+   {
+    "query": "PLCB3",
+    "entrezgene": "5331",
+    "symbol": "PLCB3",
+    "type_of_gene": "protein-coding",
+    "name": "phospholipase C beta 3"
+   },
+   {
+    "query": "ELL",
+    "entrezgene": "8178",
+    "symbol": "ELL",
+    "type_of_gene": "protein-coding",
+    "name": "elongation factor for RNA polymerase II"
+   },
+   {
+    "query": "MAPKAPK2",
+    "entrezgene": "9261",
+    "symbol": "MAPKAPK2",
+    "type_of_gene": "protein-coding",
+    "name": "MAPK activated protein kinase 2"
+   },
+   {
+    "query": "DOCK7",
+    "entrezgene": "85440",
+    "symbol": "DOCK7",
+    "type_of_gene": "protein-coding",
+    "name": "dedicator of cytokinesis 7"
+   },
+   {
+    "query": "DOHH",
+    "entrezgene": "83475",
+    "symbol": "DOHH",
+    "type_of_gene": "protein-coding",
+    "name": "deoxyhypusine hydroxylase"
+   },
+   {
+    "query": "STK25",
+    "entrezgene": "10494",
+    "symbol": "STK25",
+    "type_of_gene": "protein-coding",
+    "name": "serine/threonine kinase 25"
+   },
+   {
+    "query": "TBXA2R",
+    "entrezgene": "6915",
+    "symbol": "TBXA2R",
+    "type_of_gene": "protein-coding",
+    "name": "thromboxane A2 receptor"
+   },
+   {
+    "query": "INPPL1",
+    "entrezgene": "3636",
+    "symbol": "INPPL1",
+    "type_of_gene": "protein-coding",
+    "name": "inositol polyphosphate phosphatase like 1"
+   },
+   {
+    "query": "C6orf120",
+    "entrezgene": "387263",
+    "symbol": "C6orf120",
+    "type_of_gene": "protein-coding",
+    "name": "chromosome 6 open reading frame 120"
+   },
+   {
+    "query": "APOC1",
+    "entrezgene": "341",
+    "symbol": "APOC1",
+    "type_of_gene": "protein-coding",
+    "name": "apolipoprotein C1"
+   },
+   {
+    "query": "CEP290",
+    "entrezgene": "80184",
+    "symbol": "CEP290",
+    "type_of_gene": "protein-coding",
+    "name": "centrosomal protein 290"
+   },
+   {
+    "query": "STK35",
+    "entrezgene": "140901",
+    "symbol": "STK35",
+    "type_of_gene": "protein-coding",
+    "name": "serine/threonine kinase 35"
+   },
+   {
+    "query": "LARP1",
+    "entrezgene": "23367",
+    "symbol": "LARP1",
+    "type_of_gene": "protein-coding",
+    "name": "La ribonucleoprotein 1, translational regulator"
+   },
+   {
+    "query": "GTF2H5",
+    "entrezgene": "404672",
+    "symbol": "GTF2H5",
+    "type_of_gene": "protein-coding",
+    "name": "general transcription factor IIH subunit 5"
+   },
+   {
+    "query": "PPP1R14B",
+    "entrezgene": "26472",
+    "symbol": "PPP1R14B",
+    "type_of_gene": "protein-coding",
+    "name": "protein phosphatase 1 regulatory inhibitor subunit 14B"
+   },
+   {
+    "query": "SBF1",
+    "entrezgene": "6305",
+    "symbol": "SBF1",
+    "type_of_gene": "protein-coding",
+    "name": "SET binding factor 1"
+   },
+   {
+    "query": "DIRC2",
+    "entrezgene": "84925",
+    "symbol": "SLC49A4",
+    "type_of_gene": "protein-coding",
+    "name": "solute carrier family 49 member 4"
+   },
+   {
+    "query": "BRD4",
+    "entrezgene": "23476",
+    "symbol": "BRD4",
+    "type_of_gene": "protein-coding",
+    "name": "bromodomain containing 4"
+   },
+   {
+    "query": "AXIN1",
+    "entrezgene": "8312",
+    "symbol": "AXIN1",
+    "type_of_gene": "protein-coding",
+    "name": "axin 1"
+   },
+   {
+    "query": "INSR",
+    "entrezgene": "3643",
+    "symbol": "INSR",
+    "type_of_gene": "protein-coding",
+    "name": "insulin receptor"
+   },
+   {
+    "query": "SKIV2L",
+    "entrezgene": "6499",
+    "symbol": "SKIC2",
+    "type_of_gene": "protein-coding",
+    "name": "SKI2 subunit of superkiller complex"
+   },
+   {
+    "query": "PRCP",
+    "entrezgene": "5547",
+    "symbol": "PRCP",
+    "type_of_gene": "protein-coding",
+    "name": "prolylcarboxypeptidase"
+   },
+   {
+    "query": "B3GALT5",
+    "entrezgene": "10317",
+    "symbol": "B3GALT5",
+    "type_of_gene": "protein-coding",
+    "name": "beta-1,3-galactosyltransferase 5"
+   },
+   {
+    "query": "TAF12",
+    "entrezgene": "6883",
+    "symbol": "TAF12",
+    "type_of_gene": "protein-coding",
+    "name": "TATA-box binding protein associated factor 12"
+   },
+   {
+    "query": "VPS52",
+    "entrezgene": "6293",
+    "symbol": "VPS52",
+    "type_of_gene": "protein-coding",
+    "name": "VPS52 subunit of GARP complex"
+   },
+   {
+    "query": "RPS29",
+    "entrezgene": "6235",
+    "symbol": "RPS29",
+    "type_of_gene": "protein-coding",
+    "name": "ribosomal protein S29"
+   },
+   {
+    "query": "ZNF304",
+    "entrezgene": "57343",
+    "symbol": "ZNF304",
+    "type_of_gene": "protein-coding",
+    "name": "zinc finger protein 304"
+   },
+   {
+    "query": "C14orf2",
+    "entrezgene": "9556",
+    "symbol": "ATP5MJ",
+    "type_of_gene": "protein-coding",
+    "name": "ATP synthase membrane subunit j"
+   },
+   {
+    "query": "ITGA3",
+    "entrezgene": "3675",
+    "symbol": "ITGA3",
+    "type_of_gene": "protein-coding",
+    "name": "integrin subunit alpha 3"
+   },
+   {
+    "query": "GAS6",
+    "entrezgene": "2621",
+    "symbol": "GAS6",
+    "type_of_gene": "protein-coding",
+    "name": "growth arrest specific 6"
+   },
+   {
+    "query": "ARF6",
+    "entrezgene": "382",
+    "symbol": "ARF6",
+    "type_of_gene": "protein-coding",
+    "name": "ARF GTPase 6"
+   },
+   {
+    "query": "SPSB1",
+    "entrezgene": "80176",
+    "symbol": "SPSB1",
+    "type_of_gene": "protein-coding",
+    "name": "splA/ryanodine receptor domain and SOCS box containing 1"
+   },
+   {
+    "query": "USP54",
+    "entrezgene": "159195",
+    "symbol": "USP54",
+    "type_of_gene": "protein-coding",
+    "name": "ubiquitin specific peptidase 54"
+   },
+   {
+    "query": "SLC2A8",
+    "entrezgene": "29988",
+    "symbol": "SLC2A8",
+    "type_of_gene": "protein-coding",
+    "name": "solute carrier family 2 member 8"
+   },
+   {
+    "query": "GCA",
+    "entrezgene": "25801",
+    "symbol": "GCA",
+    "type_of_gene": "protein-coding",
+    "name": "grancalcin"
+   },
+   {
+    "query": "CCL11",
+    "entrezgene": "6356",
+    "symbol": "CCL11",
+    "type_of_gene": "protein-coding",
+    "name": "C-C motif chemokine ligand 11"
+   },
+   {
+    "query": "SERPINF1",
+    "entrezgene": "5176",
+    "symbol": "SERPINF1",
+    "type_of_gene": "protein-coding",
+    "name": "serpin family F member 1"
+   },
+   {
+    "query": "FBXL12",
+    "entrezgene": "54850",
+    "symbol": "FBXL12",
+    "type_of_gene": "protein-coding",
+    "name": "F-box and leucine rich repeat protein 12"
+   },
+   {
+    "query": "TBC1D2B",
+    "entrezgene": "23102",
+    "symbol": "TBC1D2B",
+    "type_of_gene": "protein-coding",
+    "name": "TBC1 domain family member 2B"
+   },
+   {
+    "query": "MAN2A1",
+    "entrezgene": "4124",
+    "symbol": "MAN2A1",
+    "type_of_gene": "protein-coding",
+    "name": "mannosidase alpha class 2A member 1"
+   },
+   {
+    "query": "HIST1H2BN",
+    "entrezgene": "8341",
+    "symbol": "H2BC15",
+    "type_of_gene": "protein-coding",
+    "name": "H2B clustered histone 15"
+   },
+   {
+    "query": "GNB2",
+    "entrezgene": "2783",
+    "symbol": "GNB2",
+    "type_of_gene": "protein-coding",
+    "name": "G protein subunit beta 2"
+   },
+   {
+    "query": "ACYP2",
+    "entrezgene": "98",
+    "symbol": "ACYP2",
+    "type_of_gene": "protein-coding",
+    "name": "acylphosphatase 2"
+   },
+   {
+    "query": "ARAF",
+    "entrezgene": "369",
+    "symbol": "ARAF",
+    "type_of_gene": "protein-coding",
+    "name": "A-Raf proto-oncogene, serine/threonine kinase"
+   },
+   {
+    "query": "BLVRA",
+    "entrezgene": "644",
+    "symbol": "BLVRA",
+    "type_of_gene": "protein-coding",
+    "name": "biliverdin reductase A"
+   },
+   {
+    "query": "HOMER3",
+    "entrezgene": "9454",
+    "symbol": "HOMER3",
+    "type_of_gene": "protein-coding",
+    "name": "homer scaffold protein 3"
+   },
+   {
+    "query": "PUS1",
+    "entrezgene": "80324",
+    "symbol": "PUS1",
+    "type_of_gene": "protein-coding",
+    "name": "pseudouridine synthase 1"
+   },
+   {
+    "query": "ACSM1",
+    "entrezgene": "116285",
+    "symbol": "ACSM1",
+    "type_of_gene": "protein-coding",
+    "name": "acyl-CoA synthetase medium chain family member 1"
+   },
+   {
+    "query": "ADAL",
+    "entrezgene": "161823",
+    "symbol": "MAPDA",
+    "type_of_gene": "protein-coding",
+    "name": "N6-Methyl-AMP deaminase"
+   },
+   {
+    "query": "C3orf33",
+    "entrezgene": "285315",
+    "symbol": "MISO1",
+    "type_of_gene": "protein-coding",
+    "name": "mitochondrial inner membrane subdomain organizer 1"
+   },
+   {
+    "query": "GBE1",
+    "entrezgene": "2632",
+    "symbol": "GBE1",
+    "type_of_gene": "protein-coding",
+    "name": "1,4-alpha-glucan branching enzyme 1"
+   },
+   {
+    "query": "COMP",
+    "entrezgene": "1311",
+    "symbol": "COMP",
+    "type_of_gene": "protein-coding",
+    "name": "cartilage oligomeric matrix protein"
+   },
+   {
+    "query": "OXSR1",
+    "entrezgene": "9943",
+    "symbol": "OXSR1",
+    "type_of_gene": "protein-coding",
+    "name": "oxidative stress responsive kinase 1"
+   },
+   {
+    "query": "MVD",
+    "entrezgene": "4597",
+    "symbol": "MVD",
+    "type_of_gene": "protein-coding",
+    "name": "mevalonate diphosphate decarboxylase"
+   },
+   {
+    "query": "MLXIP",
+    "entrezgene": "22877",
+    "symbol": "MLXIP",
+    "type_of_gene": "protein-coding",
+    "name": "MLX interacting protein"
+   },
+   {
+    "query": "DDX6",
+    "entrezgene": "1656",
+    "symbol": "DDX6",
+    "type_of_gene": "protein-coding",
+    "name": "DEAD-box helicase 6"
+   }
+  ]
+ },
+ "kidney": {
+  "geo_accession": "GSE36895",
+  "listed": [
+   "NPHS2",
+   "SPAG4",
+   "UMOD",
+   "SFRP1",
+   "FGF1",
+   "SLC12A1",
+   "EGLN3",
+   "IGFBP3",
+   "ATP6V0D2",
+   "HK2",
+   "CALB1",
+   "GGT6",
+   "CWH43",
+   "CLDN8",
+   "HILPDA",
+   "HEPACAM2",
+   "LPPR1",
+   "ATP6V0A4",
+   "ACSF2",
+   "ANGPTL4",
+   "SCNN1G",
+   "PTH1R",
+   "CLIC5",
+   "FAM3B",
+   "CLCNKB",
+   "ENO2",
+   "SLIT2",
+   "PPAPDC1A",
+   "PRKCDBP",
+   "FUT11",
+   "CRHBP",
+   "TMPRSS2",
+   "PLCXD3",
+   "SAP30",
+   "SLC47A2",
+   "PTGDS",
+   "HS6ST2",
+   "FXYD4",
+   "ATP6V1G3",
+   "TYRP1",
+   "TCEAL2",
+   "TNNC1",
+   "DMRT2",
+   "CNTN1",
+   "HPD",
+   "SERPINA5",
+   "KNG1",
+   "GPD1L",
+   "STAP1",
+   "C5",
+   "CAV1",
+   "PDK1",
+   "PTPRO",
+   "RASL11B",
+   "SLC26A7",
+   "GAS1",
+   "CAV2",
+   "TFAP2B",
+   "LDHA",
+   "NPHS1",
+   "TCF21",
+   "DDB2",
+   "SLC2A12",
+   "PACRG",
+   "KCNJ10",
+   "DIO1",
+   "DACH1",
+   "ARHGEF26",
+   "GPC3",
+   "BMPR1B",
+   "SEC61G",
+   "NRK",
+   "ALDOA",
+   "VEGFA",
+   "MUC15",
+   "EIF4H",
+   "CA10",
+   "MAN1C1",
+   "COL4A6",
+   "SOSTDC1",
+   "SOST",
+   "ATP6V1C2",
+   "ATP6V1B1",
+   "ANGPTL1",
+   "FABP5"
+  ],
+  "records": [
+   {
+    "query": "NPHS2",
+    "entrezgene": "7827",
+    "symbol": "NPHS2",
+    "type_of_gene": "protein-coding",
+    "name": "NPHS2 stomatin family member, podocin"
+   },
+   {
+    "query": "SPAG4",
+    "entrezgene": "6676",
+    "symbol": "SPAG4",
+    "type_of_gene": "protein-coding",
+    "name": "sperm associated antigen 4"
+   },
+   {
+    "query": "UMOD",
+    "entrezgene": "7369",
+    "symbol": "UMOD",
+    "type_of_gene": "protein-coding",
+    "name": "uromodulin"
+   },
+   {
+    "query": "SFRP1",
+    "entrezgene": "6422",
+    "symbol": "SFRP1",
+    "type_of_gene": "protein-coding",
+    "name": "secreted frizzled related protein 1"
+   },
+   {
+    "query": "FGF1",
+    "entrezgene": "2246",
+    "symbol": "FGF1",
+    "type_of_gene": "protein-coding",
+    "name": "fibroblast growth factor 1"
+   },
+   {
+    "query": "SLC12A1",
+    "entrezgene": "6557",
+    "symbol": "SLC12A1",
+    "type_of_gene": "protein-coding",
+    "name": "solute carrier family 12 member 1"
+   },
+   {
+    "query": "EGLN3",
+    "entrezgene": "112399",
+    "symbol": "EGLN3",
+    "type_of_gene": "protein-coding",
+    "name": "egl-9 family hypoxia inducible factor 3"
+   },
+   {
+    "query": "IGFBP3",
+    "entrezgene": "3486",
+    "symbol": "IGFBP3",
+    "type_of_gene": "protein-coding",
+    "name": "insulin like growth factor binding protein 3"
+   },
+   {
+    "query": "ATP6V0D2",
+    "entrezgene": "245972",
+    "symbol": "ATP6V0D2",
+    "type_of_gene": "protein-coding",
+    "name": "ATPase H+ transporting V0 subunit d2"
+   },
+   {
+    "query": "HK2",
+    "entrezgene": "3099",
+    "symbol": "HK2",
+    "type_of_gene": "protein-coding",
+    "name": "hexokinase 2"
+   },
+   {
+    "query": "HK2",
+    "entrezgene": "29911",
+    "symbol": "HOOK2",
+    "type_of_gene": "protein-coding",
+    "name": "hook microtubule tethering protein 2"
+   },
+   {
+    "query": "HK2",
+    "entrezgene": "3741",
+    "symbol": "KCNA5",
+    "type_of_gene": "protein-coding",
+    "name": "potassium voltage-gated channel subfamily A member 5"
+   },
+   {
+    "query": "HK2",
+    "entrezgene": "3796",
+    "symbol": "KIF2A",
+    "type_of_gene": "protein-coding",
+    "name": "kinesin family member 2A"
+   },
+   {
+    "query": "HK2",
+    "entrezgene": "3817",
+    "symbol": "KLK2",
+    "type_of_gene": "protein-coding",
+    "name": "kallikrein related peptidase 2"
+   },
+   {
+    "query": "CALB1",
+    "entrezgene": "793",
+    "symbol": "CALB1",
+    "type_of_gene": "protein-coding",
+    "name": "calbindin 1"
+   },
+   {
+    "query": "GGT6",
+    "entrezgene": "124975",
+    "symbol": "GGT6",
+    "type_of_gene": "protein-coding",
+    "name": "gamma-glutamyltransferase 6"
+   },
+   {
+    "query": "CWH43",
+    "entrezgene": "80157",
+    "symbol": "CWH43",
+    "type_of_gene": "protein-coding",
+    "name": "cell wall biogenesis 43 C-terminal homolog"
+   },
+   {
+    "query": "CLDN8",
+    "entrezgene": "9073",
+    "symbol": "CLDN8",
+    "type_of_gene": "protein-coding",
+    "name": "claudin 8"
+   },
+   {
+    "query": "HILPDA",
+    "entrezgene": "29923",
+    "symbol": "HILPDA",
+    "type_of_gene": "protein-coding",
+    "name": "hypoxia inducible lipid droplet associated"
+   },
+   {
+    "query": "HEPACAM2",
+    "entrezgene": "253012",
+    "symbol": "HEPACAM2",
+    "type_of_gene": "protein-coding",
+    "name": "HEPACAM family member 2"
+   },
+   {
+    "query": "LPPR1",
+    "entrezgene": "54886",
+    "symbol": "PLPPR1",
+    "type_of_gene": "protein-coding",
+    "name": "phospholipid phosphatase related 1"
+   },
+   {
+    "query": "ATP6V0A4",
+    "entrezgene": "50617",
+    "symbol": "ATP6V0A4",
+    "type_of_gene": "protein-coding",
+    "name": "ATPase H+ transporting V0 subunit a4"
+   },
+   {
+    "query": "ACSF2",
+    "entrezgene": "80221",
+    "symbol": "ACSF2",
+    "type_of_gene": "protein-coding",
+    "name": "acyl-CoA synthetase family member 2"
+   },
+   {
+    "query": "ANGPTL4",
+    "entrezgene": "51129",
+    "symbol": "ANGPTL4",
+    "type_of_gene": "protein-coding",
+    "name": "angiopoietin like 4"
+   },
+   {
+    "query": "SCNN1G",
+    "entrezgene": "6340",
+    "symbol": "SCNN1G",
+    "type_of_gene": "protein-coding",
+    "name": "sodium channel epithelial 1 subunit gamma"
+   },
+   {
+    "query": "PTH1R",
+    "entrezgene": "5745",
+    "symbol": "PTH1R",
+    "type_of_gene": "protein-coding",
+    "name": "parathyroid hormone 1 receptor"
+   },
+   {
+    "query": "CLIC5",
+    "entrezgene": "53405",
+    "symbol": "CLIC5",
+    "type_of_gene": "protein-coding",
+    "name": "CLIC family member 5"
+   },
+   {
+    "query": "FAM3B",
+    "entrezgene": "54097",
+    "symbol": "FAM3B",
+    "type_of_gene": "protein-coding",
+    "name": "FAM3 metabolism regulating signaling molecule B"
+   },
+   {
+    "query": "CLCNKB",
+    "entrezgene": "1188",
+    "symbol": "CLCNKB",
+    "type_of_gene": "protein-coding",
+    "name": "chloride voltage-gated channel Kb"
+   },
+   {
+    "query": "ENO2",
+    "entrezgene": "2026",
+    "symbol": "ENO2",
+    "type_of_gene": "protein-coding",
+    "name": "enolase 2"
+   },
+   {
+    "query": "SLIT2",
+    "entrezgene": "9353",
+    "symbol": "SLIT2",
+    "type_of_gene": "protein-coding",
+    "name": "slit guidance ligand 2"
+   },
+   {
+    "query": "SLIT2",
+    "entrezgene": "6586",
+    "symbol": "SLIT3",
+    "type_of_gene": "protein-coding",
+    "name": "slit guidance ligand 3"
+   },
+   {
+    "query": "PPAPDC1A",
+    "entrezgene": "196051",
+    "symbol": "PLPP4",
+    "type_of_gene": "protein-coding",
+    "name": "phospholipid phosphatase 4"
+   },
+   {
+    "query": "PRKCDBP",
+    "entrezgene": "112464",
+    "symbol": "CAVIN3",
+    "type_of_gene": "protein-coding",
+    "name": "caveolae associated protein 3"
+   },
+   {
+    "query": "FUT11",
+    "entrezgene": "170384",
+    "symbol": "POFUT4",
+    "type_of_gene": "protein-coding",
+    "name": "protein O-fucosyltransferase 4"
+   },
+   {
+    "query": "CRHBP",
+    "entrezgene": "1393",
+    "symbol": "CRHBP",
+    "type_of_gene": "protein-coding",
+    "name": "corticotropin releasing hormone binding protein"
+   },
+   {
+    "query": "TMPRSS2",
+    "entrezgene": "7113",
+    "symbol": "TMPRSS2",
+    "type_of_gene": "protein-coding",
+    "name": "transmembrane serine protease 2"
+   },
+   {
+    "query": "PLCXD3",
+    "entrezgene": "345557",
+    "symbol": "PLCXD3",
+    "type_of_gene": "protein-coding",
+    "name": "phosphatidylinositol specific phospholipase C X domain containing 3"
+   },
+   {
+    "query": "SAP30",
+    "entrezgene": "8819",
+    "symbol": "SAP30",
+    "type_of_gene": "protein-coding",
+    "name": "Sin3A associated protein 30"
+   },
+   {
+    "query": "SLC47A2",
+    "entrezgene": "146802",
+    "symbol": "SLC47A2",
+    "type_of_gene": "protein-coding",
+    "name": "solute carrier family 47 member 2"
+   },
+   {
+    "query": "PTGDS",
+    "entrezgene": "5730",
+    "symbol": "PTGDS",
+    "type_of_gene": "protein-coding",
+    "name": "prostaglandin D2 synthase"
+   },
+   {
+    "query": "HS6ST2",
+    "entrezgene": "90161",
+    "symbol": "HS6ST2",
+    "type_of_gene": "protein-coding",
+    "name": "heparan sulfate 6-O-sulfotransferase 2"
+   },
+   {
+    "query": "FXYD4",
+    "entrezgene": "53828",
+    "symbol": "FXYD4",
+    "type_of_gene": "protein-coding",
+    "name": "FXYD domain containing ion transport regulator 4"
+   },
+   {
+    "query": "ATP6V1G3",
+    "entrezgene": "127124",
+    "symbol": "ATP6V1G3",
+    "type_of_gene": "protein-coding",
+    "name": "ATPase H+ transporting V1 subunit G3"
+   },
+   {
+    "query": "TYRP1",
+    "entrezgene": "7306",
+    "symbol": "TYRP1",
+    "type_of_gene": "protein-coding",
+    "name": "tyrosinase related protein 1"
+   },
+   {
+    "query": "TCEAL2",
+    "entrezgene": "140597",
+    "symbol": "TCEAL2",
+    "type_of_gene": "protein-coding",
+    "name": "transcription elongation factor A like 2"
+   },
+   {
+    "query": "TNNC1",
+    "entrezgene": "7134",
+    "symbol": "TNNC1",
+    "type_of_gene": "protein-coding",
+    "name": "troponin C1, slow skeletal and cardiac type"
+   },
+   {
+    "query": "TNNC1",
+    "entrezgene": "7137",
+    "symbol": "TNNI3",
+    "type_of_gene": "protein-coding",
+    "name": "troponin I3, cardiac type"
+   },
+   {
+    "query": "DMRT2",
+    "entrezgene": "10655",
+    "symbol": "DMRT2",
+    "type_of_gene": "protein-coding",
+    "name": "doublesex and mab-3 related transcription factor 2"
+   },
+   {
+    "query": "CNTN1",
+    "entrezgene": "1272",
+    "symbol": "CNTN1",
+    "type_of_gene": "protein-coding",
+    "name": "contactin 1"
+   },
+   {
+    "query": "HPD",
+    "entrezgene": "3242",
+    "symbol": "HPD",
+    "type_of_gene": "protein-coding",
+    "name": "4-hydroxyphenylpyruvate dioxygenase"
+   },
+   {
+    "query": "SERPINA5",
+    "entrezgene": "5104",
+    "symbol": "SERPINA5",
+    "type_of_gene": "protein-coding",
+    "name": "serpin family A member 5"
+   },
+   {
+    "query": "KNG1",
+    "entrezgene": "3827",
+    "symbol": "KNG1",
+    "type_of_gene": "protein-coding",
+    "name": "kininogen 1"
+   },
+   {
+    "query": "GPD1L",
+    "entrezgene": "23171",
+    "symbol": "GPD1L",
+    "type_of_gene": "protein-coding",
+    "name": "glycerol-3-phosphate dehydrogenase 1 like"
+   },
+   {
+    "query": "STAP1",
+    "entrezgene": "26228",
+    "symbol": "STAP1",
+    "type_of_gene": "protein-coding",
+    "name": "signal transducing adaptor family member 1"
+   },
+   {
+    "query": "STAP1",
+    "entrezgene": "8409",
+    "symbol": "UXT",
+    "type_of_gene": "protein-coding",
+    "name": "ubiquitously expressed prefoldin like chaperone"
+   },
+   {
+    "query": "C5",
+    "entrezgene": "727",
+    "symbol": "C5",
+    "type_of_gene": "protein-coding",
+    "name": "complement C5"
+   },
+   {
+    "query": "CAV1",
+    "entrezgene": "857",
+    "symbol": "CAV1",
+    "type_of_gene": "protein-coding",
+    "name": "caveolin 1"
+   },
+   {
+    "query": "PDK1",
+    "entrezgene": "5163",
+    "symbol": "PDK1",
+    "type_of_gene": "protein-coding",
+    "name": "pyruvate dehydrogenase kinase 1"
+   },
+   {
+    "query": "PDK1",
+    "entrezgene": "5170",
+    "symbol": "PDPK1",
+    "type_of_gene": "protein-coding",
+    "name": "3-phosphoinositide dependent protein kinase 1"
+   },
+   {
+    "query": "PTPRO",
+    "entrezgene": "5800",
+    "symbol": "PTPRO",
+    "type_of_gene": "protein-coding",
+    "name": "protein tyrosine phosphatase receptor type O"
+   },
+   {
+    "query": "PTPRO",
+    "entrezgene": "10076",
+    "symbol": "PTPRU",
+    "type_of_gene": "protein-coding",
+    "name": "protein tyrosine phosphatase receptor type U"
+   },
+   {
+    "query": "RASL11B",
+    "entrezgene": "65997",
+    "symbol": "RASL11B",
+    "type_of_gene": "protein-coding",
+    "name": "RAS like family 11 member B"
+   },
+   {
+    "query": "SLC26A7",
+    "entrezgene": "115111",
+    "symbol": "SLC26A7",
+    "type_of_gene": "protein-coding",
+    "name": "solute carrier family 26 member 7"
+   },
+   {
+    "query": "GAS1",
+    "entrezgene": "2619",
+    "symbol": "GAS1",
+    "type_of_gene": "protein-coding",
+    "name": "growth arrest specific 1"
+   },
+   {
+    "query": "CAV2",
+    "entrezgene": "858",
+    "symbol": "CAV2",
+    "type_of_gene": "protein-coding",
+    "name": "caveolin 2"
+   },
+   {
+    "query": "TFAP2B",
+    "entrezgene": "7021",
+    "symbol": "TFAP2B",
+    "type_of_gene": "protein-coding",
+    "name": "transcription factor AP-2 beta"
+   },
+   {
+    "query": "LDHA",
+    "entrezgene": "3939",
+    "symbol": "LDHA",
+    "type_of_gene": "protein-coding",
+    "name": "lactate dehydrogenase A"
+   },
+   {
+    "query": "NPHS1",
+    "entrezgene": "4868",
+    "symbol": "NPHS1",
+    "type_of_gene": "protein-coding",
+    "name": "NPHS1 adhesion molecule, nephrin"
+   },
+   {
+    "query": "TCF21",
+    "entrezgene": "6943",
+    "symbol": "TCF21",
+    "type_of_gene": "protein-coding",
+    "name": "transcription factor 21"
+   },
+   {
+    "query": "DDB2",
+    "entrezgene": "1643",
+    "symbol": "DDB2",
+    "type_of_gene": "protein-coding",
+    "name": "damage specific DNA binding protein 2"
+   },
+   {
+    "query": "SLC2A12",
+    "entrezgene": "154091",
+    "symbol": "SLC2A12",
+    "type_of_gene": "protein-coding",
+    "name": "solute carrier family 2 member 12"
+   },
+   {
+    "query": "PACRG",
+    "entrezgene": "135138",
+    "symbol": "PACRG",
+    "type_of_gene": "protein-coding",
+    "name": "parkin coregulated"
+   },
+   {
+    "query": "KCNJ10",
+    "entrezgene": "3766",
+    "symbol": "KCNJ10",
+    "type_of_gene": "protein-coding",
+    "name": "potassium inwardly rectifying channel subfamily J member 10"
+   },
+   {
+    "query": "DIO1",
+    "entrezgene": "1733",
+    "symbol": "DIO1",
+    "type_of_gene": "protein-coding",
+    "name": "iodothyronine deiodinase 1"
+   },
+   {
+    "query": "DIO1",
+    "entrezgene": "11083",
+    "symbol": "DIDO1",
+    "type_of_gene": "protein-coding",
+    "name": "death inducer-obliterator 1"
+   },
+   {
+    "query": "DACH1",
+    "entrezgene": "1602",
+    "symbol": "DACH1",
+    "type_of_gene": "protein-coding",
+    "name": "dachshund family transcription factor 1"
+   },
+   {
+    "query": "ARHGEF26",
+    "entrezgene": "26084",
+    "symbol": "ARHGEF26",
+    "type_of_gene": "protein-coding",
+    "name": "Rho guanine nucleotide exchange factor 26"
+   },
+   {
+    "query": "GPC3",
+    "entrezgene": "2719",
+    "symbol": "GPC3",
+    "type_of_gene": "protein-coding",
+    "name": "glypican 3"
+   },
+   {
+    "query": "BMPR1B",
+    "entrezgene": "658",
+    "symbol": "BMPR1B",
+    "type_of_gene": "protein-coding",
+    "name": "bone morphogenetic protein receptor type 1B"
+   },
+   {
+    "query": "SEC61G",
+    "entrezgene": "23480",
+    "symbol": "SEC61G",
+    "type_of_gene": "protein-coding",
+    "name": "SEC61 translocon subunit gamma"
+   },
+   {
+    "query": "NRK",
+    "entrezgene": "203447",
+    "symbol": "NRK",
+    "type_of_gene": "protein-coding",
+    "name": "Nik related kinase"
+   },
+   {
+    "query": "ALDOA",
+    "entrezgene": "226",
+    "symbol": "ALDOA",
+    "type_of_gene": "protein-coding",
+    "name": "aldolase, fructose-bisphosphate A"
+   },
+   {
+    "query": "VEGFA",
+    "entrezgene": "7422",
+    "symbol": "VEGFA",
+    "type_of_gene": "protein-coding",
+    "name": "vascular endothelial growth factor A"
+   },
+   {
+    "query": "MUC15",
+    "entrezgene": "143662",
+    "symbol": "MUC15",
+    "type_of_gene": "protein-coding",
+    "name": "mucin 15, cell surface associated"
+   },
+   {
+    "query": "EIF4H",
+    "entrezgene": "7458",
+    "symbol": "EIF4H",
+    "type_of_gene": "protein-coding",
+    "name": "eukaryotic translation initiation factor 4H"
+   },
+   {
+    "query": "CA10",
+    "entrezgene": "56934",
+    "symbol": "CA10",
+    "type_of_gene": "protein-coding",
+    "name": "carbonic anhydrase 10 (inactive)"
+   },
+   {
+    "query": "MAN1C1",
+    "entrezgene": "57134",
+    "symbol": "MAN1C1",
+    "type_of_gene": "protein-coding",
+    "name": "mannosidase alpha class 1C member 1"
+   },
+   {
+    "query": "COL4A6",
+    "entrezgene": "1288",
+    "symbol": "COL4A6",
+    "type_of_gene": "protein-coding",
+    "name": "collagen type IV alpha 6 chain"
+   },
+   {
+    "query": "SOSTDC1",
+    "entrezgene": "25928",
+    "symbol": "SOSTDC1",
+    "type_of_gene": "protein-coding",
+    "name": "sclerostin domain containing 1"
+   },
+   {
+    "query": "SOST",
+    "entrezgene": "50964",
+    "symbol": "SOST",
+    "type_of_gene": "protein-coding",
+    "name": "sclerostin"
+   },
+   {
+    "query": "ATP6V1C2",
+    "entrezgene": "245973",
+    "symbol": "ATP6V1C2",
+    "type_of_gene": "protein-coding",
+    "name": "ATPase H+ transporting V1 subunit C2"
+   },
+   {
+    "query": "ATP6V1B1",
+    "entrezgene": "525",
+    "symbol": "ATP6V1B1",
+    "type_of_gene": "protein-coding",
+    "name": "ATPase H+ transporting V1 subunit B1"
+   },
+   {
+    "query": "ANGPTL1",
+    "entrezgene": "9068",
+    "symbol": "ANGPTL1",
+    "type_of_gene": "protein-coding",
+    "name": "angiopoietin like 1"
+   },
+   {
+    "query": "FABP5",
+    "entrezgene": "2171",
+    "symbol": "FABP5",
+    "type_of_gene": "protein-coding",
+    "name": "fatty acid binding protein 5"
+   },
+   {
+    "query": "FABP5",
+    "entrezgene": "387934",
+    "symbol": "FABP5P1",
+    "type_of_gene": "pseudo",
+    "name": "fatty acid binding protein 5 pseudogene 1"
+   }
+  ]
+ }
+}
