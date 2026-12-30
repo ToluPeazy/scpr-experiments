@@ -1,0 +1,4 @@
+# Text is stored with LF. Data and results stay byte for byte as they are, so checksums hold on Windows.
+* text=auto eol=lf
+data/** -text
+*.gz binary

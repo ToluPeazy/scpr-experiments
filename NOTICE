@@ -1,0 +1,8 @@
+SCPR experiments
+Copyright 2026 Abiola Tolulope Babatunde
+
+The code is licensed under the Apache License, Version 2.0. See LICENSE.
+The data have their own terms. See data/README.md.
+
+experiments/smt/02_cvc5_set/scpr_dump.patch changes files of cvc5 (https://github.com/cvc5/cvc5), which is
+distributed under its own licence.

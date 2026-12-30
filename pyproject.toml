@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scpr"
+version = "0.1.0"
+description = "Set Covering Problem with Reasons: data reduction, solvers and reproducible experiments"
+readme = "README.md"
+authors = [{ name = "Abiola Tolulope Babatunde" }]
+requires-python = ">=3.11"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+dependencies = ["numpy>=1.26", "scipy>=1.11"]
+
+[project.optional-dependencies]
+sat = ["z3-solver>=4.12"]
+smt = ["cvc5>=1.2", "yices-solver>=2.6", "z3-solver>=4.12"]
+enrichment = ["ortools>=9.10"]
+foundations = ["highspy>=1.7", "z3-solver>=4.12"]
+dev = ["pytest>=8", "cvc5>=1.2", "yices-solver>=2.6", "z3-solver>=4.12", "ortools>=9.10", "highspy>=1.7"]
+
+[project.scripts]
+scpr = "scpr.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "src", "tests"]

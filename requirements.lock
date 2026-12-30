@@ -1,0 +1,11 @@
+# Versions used for the committed results, on Python 3.13.18
+numpy==2.5.3
+scipy==1.18.1
+highspy==1.16.1
+z3-solver==5.5.0.0
+cvc5==1.5.0
+yices-solver==2.6.5.post24
+ortools==9.15.6755
+pytest==9.1.1
+# The grid and presolve reruns of the foundational paper ran on Python 3.10.12 with numpy 2.2.6, highspy 1.16.1 and
+# z3-solver 5.5.0.0. cvc5 for the recorded coverings: 1.5.1-dev, commit 68ebcc2c1706e2b963ef0ef5c12bac7d330b4542.

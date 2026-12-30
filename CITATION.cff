@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software or its data, please cite it and the paper for the experiment you used."
+title: "SCPR experiments: Set Covering Problem with Reasons"
+type: software
+version: 0.1.0
+license: Apache-2.0
+authors:
+  - family-names: Babatunde
+    given-names: Abiola Tolulope
+repository-code: "https://github.com/ToluPeazy/scpr-experiments"
+references:
+  - type: dataset
+    title: "Supplementary_Files_For_SCPR"
+    doi: 10.5281/zenodo.15326494
+    year: 2025
+    authors:
+      - family-names: Babatunde
+        given-names: Abiola Tolulope
+  - type: article
+    title: "Optimising Cylindrical Algebraic Coverings for use in SMT by Solving a Set Covering Problem with Reasons"
+    url: "https://arxiv.org/abs/2601.14424"
+    year: 2026
+    authors:
+      - family-names: Babatunde
+        given-names: Abiola
+      - family-names: England
+        given-names: Matthew
+      - family-names: Sadeghimanesh
+        given-names: AmirHosein
