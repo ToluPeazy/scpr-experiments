@@ -27,7 +27,7 @@ def main() -> None:
     root = Path(sys.argv[1]) / "CDCAC" / "Data" / "CDCAC_SCPR_Files"
     seen: dict = {}
     total = 0
-    for path in sorted(root.glob("*/*.txt")):
+    for path in sorted(root.glob("*/*.txt"), key=lambda p: p.parts):
         text = path.read_text()
         u, r, e = (field(text, n) for n in "URE")
         key = (path.parent.name, frozenset(u), frozenset(r), frozenset((frozenset(a), frozenset(q)) for a, q in e))

@@ -173,8 +173,10 @@ def index(every: dict[str, dict]) -> str:
 
 
 def checksums() -> str:
-    files = sorted(p for p in (ROOT / "data").rglob("*") if p.is_file() and p.name not in ("SHA256SUMS.csv", "README.md"))
-    return "file,sha256\n" + "".join(f"{p.relative_to(ROOT).as_posix()},{hashlib.sha256(p.read_bytes()).hexdigest()}\n" for p in files)
+    # sorted as text, because Windows sorts paths without regard to case
+    files = sorted(p.relative_to(ROOT).as_posix() for p in (ROOT / "data").rglob("*")
+                   if p.is_file() and p.name not in ("SHA256SUMS.csv", "README.md"))
+    return "file,sha256\n" + "".join(f"{f},{hashlib.sha256((ROOT / f).read_bytes()).hexdigest()}\n" for f in files)
 
 
 def pages() -> dict[Path, str]:

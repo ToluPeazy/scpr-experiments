@@ -28,10 +28,10 @@ def main() -> None:
     root = Path(sys.argv[1]) / "CDCAC"
     saved = root / "Results" / "CDCAC_SCPR_Results" / "Initial Results"
     every, distinct, known = defaultdict(list), defaultdict(dict), {}
-    for folder in sorted((root / "Data" / "CDCAC_SCPR_Files").iterdir()):
+    for folder in sorted((root / "Data" / "CDCAC_SCPR_Files").iterdir(), key=lambda p: p.parts):
         with open(saved / f"CDCAC_SCPR_Benchmark_{folder.name}.csv", encoding="utf-8-sig", newline="") as fh:
             rows = [r for r in csv.DictReader(fh) if r["Dataset"].startswith("SCPR Data")]
-        for path, row in zip(sorted(folder.glob("*.txt")), rows, strict=True):
+        for path, row in zip(sorted(folder.glob("*.txt"), key=lambda p: p.parts), rows, strict=True):
             u, r, e = (field(path.read_text(), n) for n in "URE")
             key = (frozenset(u), frozenset(r), frozenset((frozenset(a), frozenset(q)) for a, q in e))
             inst = Instance.build(e, u, r)

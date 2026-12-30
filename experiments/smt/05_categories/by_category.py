@@ -64,7 +64,7 @@ def recorded() -> dict[str, list[Instance]]:
 def archive(folder: str) -> None:
     root = Path(folder) / "CDCAC"
     out, known = {}, {}
-    for d in sorted((root / "Data" / "CDCAC_SCPR_Files").iterdir()):
+    for d in sorted((root / "Data" / "CDCAC_SCPR_Files").iterdir(), key=lambda p: p.parts):
         saved = root / "Results" / "CDCAC_SCPR_Results" / "Initial Results" / f"CDCAC_SCPR_Benchmark_{d.name}.csv"
         with open(saved, encoding="utf-8-sig", newline="") as fh:
             rows = [r for r in csv.DictReader(fh) if r["Dataset"].startswith("SCPR Data")]
@@ -72,7 +72,7 @@ def archive(folder: str) -> None:
                    for c in ("Linear Programming", "SAT Solver", "Partial MaxSAT", "Greedy Algorithm", "MLSES_CC Algorithm",
                              "Genetic Algorithm", "Simulated Annealing", "Particle Swarm Optimisation")}
         seen, secs = defaultdict(Counter), defaultdict(list)
-        for path, row in zip(sorted(d.glob("*.txt")), rows, strict=True):
+        for path, row in zip(sorted(d.glob("*.txt"), key=lambda p: p.parts), rows, strict=True):
             u, r, e = (field(path.read_text(), n) for n in "URE")
             inst = Instance.build(e, u, r)
             key = (frozenset(u), frozenset(r), frozenset((frozenset(a), frozenset(q)) for a, q in e))
