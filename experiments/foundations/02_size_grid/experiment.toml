@@ -1,0 +1,51 @@
+title = "The size grid: exact solvers with and without the reduction"
+paper = "Foundations, Stage 2 (Table 2)"
+status = "Final"
+question = """
+How many instances of the thesis size grid can three exact solvers settle in 60 seconds, and how many more after the reduction? The instances have up to several thousand elements, reasons and pairs.
+"""
+time = "about 8 hours on 4 processors; 1,932 runs of at most 60 seconds"
+machine = "Intel Core Ultra 9 285H, Linux virtual machine on Windows with 4 processors and 8 GB of memory"
+check = "python check.py"
+checks = "tests the stored runs for contradictions and makes the table again. A few seconds; it solves nothing, because the instances are too large for this repository."
+times = ["seconds", "reduce_seconds"]
+expect = [
+  "333 archived instances. In 11 of them some element lies in no covering set, so they have no solution and are not run.",
+  "Solved out of 322, without and with the reduction: integer program 185 and 209, SAT 278 and 284, partial MaxSAT 293 and 300.",
+  "Solved out of the 113 instances of the first version: 69 and 77, 105 and 105, 110 and 111.",
+  "No two solvers prove different optima, and every answer is a cover.",
+]
+limits = [
+  "Counts at a time limit depend on the machine. A faster one solves more.",
+  "In the main pass 25 runs were killed for lack of memory while several ran at once. repeats.csv holds their repeats, one at a time, and those of 7 runs that were under way when the computer paused. All 32 timed out.",
+]
+
+[places]
+ARCHIVE_ZIP = "`SCPR_Supplementary_Materials.zip` from https://doi.org/10.5281/zenodo.15326494"
+
+[data]
+"data/foundations/published_grid.json" = "the names of the 113 instances that the first version of the paper used"
+
+[[steps]]
+what = "Pack the archived instances into bit matrices"
+run = ["python pack_grid.py {ARCHIVE_ZIP} new/grid"]
+note = "Prints 333 instances, 11 without a solution. The packed files stay out of the repository."
+
+[[steps]]
+what = "Run each solver on each instance, whole and reduced"
+run = ["python run_grid.py new/grid --out new"]
+makes = ["results/runs.csv"]
+timed = true
+note = "Safe to stop and start again: finished runs are skipped."
+
+[[steps]]
+what = "Repeat, one at a time, the runs that were killed for lack of memory"
+run = ["python run_grid.py new/grid --repeat-killed --out new"]
+makes = ["results/repeats.csv"]
+timed = true
+
+[[steps]]
+what = "Make the table"
+run = ["python make_table.py --out new"]
+makes = ["results/table.tex"]
+timed = true

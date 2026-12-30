@@ -1,0 +1,47 @@
+title = "500 small instances: the reduction and the saved answers"
+paper = "Foundations, Stage 1 (Table 1)"
+status = "Final"
+question = """
+How were the 500 small random instances of the thesis made, how much do Rules 1 and 2 remove from them, do they keep the optimum, and are the answers that the thesis saved for eight solvers correct?
+"""
+time = "about 10 minutes"
+machine = "any; nothing is timed"
+check = "python check.py"
+checks = "generates and reduces all 500 instances again and proves every optimum again. About a minute."
+expect = [
+  "Step 1 gives exactly the 500 archived instances.",
+  "The thesis code gives the sizes of the thesis, Table 5.3: 26,288 elements, 6,257 reasons, 17,855 pairs.",
+  "Rules 1 and 2, repeated until nothing changes, leave 26,103 elements, 6,042 reasons and 16,968 pairs.",
+  "Both keep the optimum on all 500 instances. The mean optimum is 2.644.",
+  "Saved answers before the reduction: the integer program and SAT are optimal on 500, partial MaxSAT on 498, greedy and MLSES-CC on 455.",
+]
+limits = [
+  "The thesis drew the three sizes of each instance without a seed, so they are stored and cannot be drawn again. The generator uses |U| from 10 to 100, |R| from 5 to 20 and |E| from 10 to 150.",
+  "The answers of the genetic algorithm, simulated annealing, particle swarm and MLSES-CC come from the thesis runs. They are tested here and not run again.",
+  "reduction_sizes.py also reports the Maple set and the four thesis enrichment instances, from the files in data/.",
+]
+
+[places]
+ARCHIVE = "the unpacked folder `SCPR_Supplementary_Materials` of https://doi.org/10.5281/zenodo.15326494"
+
+[data]
+"data/foundations/small500_sizes.csv" = "the number and the three sizes of each instance"
+"data/foundations/small500.jsonl" = "the 500 instances, made by step 1"
+"data/enrichment/thesis/" = "the four enrichment instances of the thesis, as archived on Zenodo"
+
+[[steps]]
+what = "Generate the 500 instances from their sizes and numbers"
+run = ["python generate.py --out new"]
+makes = ["../../../data/foundations/small500.jsonl"]
+
+[[steps]]
+what = "Test the saved answers of the eight solvers against the archived instances"
+run = ["python recheck.py {ARCHIVE} --out new"]
+makes = ["results/checked.json", "results/checked.tex"]
+note = "Also reads the 500 instances from the archive and writes them in the same form as step 1, which shows that the two agree."
+
+[[steps]]
+what = "Apply the thesis code and Rules 1 and 2, and prove each optimum before and after"
+run = ["python reduction_sizes.py --out new"]
+makes = ["results/sizes.json", "results/table1.tex"]
+note = "This step reads the stored instances and needs no archive."

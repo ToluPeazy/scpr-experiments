@@ -1,0 +1,15 @@
+\begin{tabular}{lrrrrrr}
+\hline
+ & \multicolumn{3}{c}{Before reduction} & \multicolumn{3}{c}{After reduction} \\
+Method & Optimal & Larger & No cover & Optimal & Larger & No cover \\
+\hline
+Chained IP (HiGHS) & 500 & 0 & 0 & 500 & 0 & 0 \\
+SAT (Z3) & 500 & 0 & 0 & 500 & 0 & 0 \\
+Partial MaxSAT (Z3) & 498 & 2 & 0 & 498 & 2 & 0 \\
+Greedy & 455 & 43 & 2 & 456 & 42 & 2 \\
+MLSES-CC & 455 & 43 & 2 & 456 & 42 & 2 \\
+Genetic algorithm & 440 & 52 & 8 & 439 & 54 & 7 \\
+Simulated annealing & 214 & 275 & 11 & 216 & 276 & 8 \\
+Particle swarm & 414 & 26 & 60 & 416 & 32 & 52 \\
+\hline
+\end{tabular}

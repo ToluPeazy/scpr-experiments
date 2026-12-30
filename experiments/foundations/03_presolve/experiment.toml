@@ -1,0 +1,33 @@
+title = "The reduction against the presolve of a modern solver"
+paper = "Foundations, Stage 3"
+status = "Final"
+question = """
+HiGHS simplifies every model before it solves it. Do Rules 1 and 2 still save time on top of that?
+"""
+time = "about 3.5 hours; 720 runs, one at a time"
+machine = "Intel Core Ultra 9 285H, Linux virtual machine on Windows with 4 processors and 8 GB of memory"
+check = "python check.py"
+checks = "makes four of the 720 runs again and tests the stored file. A few seconds."
+times = ["reduce_s", "total_s", "nodes"]
+expect = [
+  "720 runs on 60 instances, all solved to a proved optimum, and never two different optima for one instance.",
+  "Rule 2 saves time in 180 of 180 comparisons, by a factor of 2.62 in the geometric mean (1.02 to 28.3).",
+  "Rule 1 alone changes nothing here: factor 0.99. Both rules together: 2.62.",
+]
+limits = [
+  "The instances are generated so that Rule 2 has dominated pairs to remove. They say nothing about how common such pairs are in practice.",
+  "One solver, HiGHS, on one thread.",
+  "first_version.py is the script of the first version of the paper, kept for the record. Its instance generator is the same.",
+]
+
+[data]
+"no files" = "the instances are generated from fixed seeds"
+
+[[steps]]
+what = "Generate 60 instances and solve each under four conditions with three solver seeds"
+run = ["python run_presolve.py --out new"]
+makes = ["results/runs.csv"]
+
+[[steps]]
+what = "Print the summary quoted in the paper"
+run = ["python run_presolve.py --summary --out new"]

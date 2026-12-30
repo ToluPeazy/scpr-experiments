@@ -1,0 +1,104 @@
+{
+ "instances": 500,
+ "mean_optimum": 2.644,
+ "before": {
+  "Linear Programming": {
+   "optimal": 500,
+   "larger": 0,
+   "not_a_cover": 0,
+   "none": 0
+  },
+  "SAT Solver": {
+   "optimal": 500,
+   "larger": 0,
+   "not_a_cover": 0,
+   "none": 0
+  },
+  "Partial MaxSAT": {
+   "optimal": 498,
+   "larger": 2,
+   "not_a_cover": 0,
+   "none": 0
+  },
+  "Greedy Algorithm": {
+   "optimal": 455,
+   "larger": 43,
+   "not_a_cover": 2,
+   "none": 0
+  },
+  "MLSES_CC Algorithm": {
+   "optimal": 455,
+   "larger": 43,
+   "not_a_cover": 2,
+   "none": 0
+  },
+  "Genetic Algorithm": {
+   "optimal": 440,
+   "larger": 52,
+   "not_a_cover": 8,
+   "none": 0
+  },
+  "Simulated Annealing": {
+   "optimal": 214,
+   "larger": 275,
+   "not_a_cover": 11,
+   "none": 0
+  },
+  "Particle Swarm Optimisation": {
+   "optimal": 414,
+   "larger": 26,
+   "not_a_cover": 60,
+   "none": 0
+  }
+ },
+ "after": {
+  "Linear Programming": {
+   "optimal": 500,
+   "larger": 0,
+   "not_a_cover": 0,
+   "none": 0
+  },
+  "SAT Solver": {
+   "optimal": 500,
+   "larger": 0,
+   "not_a_cover": 0,
+   "none": 0
+  },
+  "Partial MaxSAT": {
+   "optimal": 498,
+   "larger": 2,
+   "not_a_cover": 0,
+   "none": 0
+  },
+  "Greedy Algorithm": {
+   "optimal": 456,
+   "larger": 42,
+   "not_a_cover": 2,
+   "none": 0
+  },
+  "MLSES_CC Algorithm": {
+   "optimal": 456,
+   "larger": 42,
+   "not_a_cover": 2,
+   "none": 0
+  },
+  "Genetic Algorithm": {
+   "optimal": 439,
+   "larger": 54,
+   "not_a_cover": 7,
+   "none": 0
+  },
+  "Simulated Annealing": {
+   "optimal": 216,
+   "larger": 276,
+   "not_a_cover": 8,
+   "none": 0
+  },
+  "Particle Swarm Optimisation": {
+   "optimal": 416,
+   "larger": 32,
+   "not_a_cover": 52,
+   "none": 0
+  }
+ }
+}

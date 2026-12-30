@@ -1,0 +1,190 @@
+{
+ "small": {
+  "instances": 500,
+  "U_R_E": {
+   "before": [
+    26534,
+    6257,
+    38370
+   ],
+   "thesis_code": [
+    26288,
+    6257,
+    17855
+   ],
+   "rules": [
+    26103,
+    6042,
+    16968
+   ]
+  },
+  "settled": {
+   "thesis_code": 0,
+   "rules": 8
+  },
+  "fixed_reasons": {
+   "thesis_code": 48,
+   "rules": 59
+  },
+  "optimum_kept": {
+   "thesis_code": 500,
+   "rules": 500
+  }
+ },
+ "cdcac": {
+  "instances": 2922,
+  "U_R_E": {
+   "before": [
+    11531,
+    13851,
+    9056
+   ],
+   "thesis_code": [
+    938,
+    13851,
+    5835
+   ],
+   "rules": [
+    936,
+    754,
+    754
+   ]
+  },
+  "settled": {
+   "thesis_code": 2747,
+   "rules": 2748
+  },
+  "fixed_reasons": {
+   "thesis_code": 7883,
+   "rules": 7886
+  }
+ },
+ "lung": {
+  "instances": 1,
+  "U_R_E": {
+   "before": [
+    52,
+    6522,
+    469
+   ],
+   "thesis_code": [
+    48,
+    6522,
+    244
+   ],
+   "rules": [
+    46,
+    5325,
+    217
+   ]
+  },
+  "settled": {
+   "thesis_code": 0,
+   "rules": 0
+  },
+  "fixed_reasons": {
+   "thesis_code": 174,
+   "rules": 176
+  },
+  "optimum_kept": {
+   "thesis_code": 1,
+   "rules": 1
+  }
+ },
+ "cervical": {
+  "instances": 1,
+  "U_R_E": {
+   "before": [
+    50,
+    6425,
+    447
+   ],
+   "thesis_code": [
+    42,
+    6425,
+    190
+   ],
+   "rules": [
+    34,
+    4342,
+    145
+   ]
+  },
+  "settled": {
+   "thesis_code": 0,
+   "rules": 0
+  },
+  "fixed_reasons": {
+   "thesis_code": 516,
+   "rules": 530
+  },
+  "optimum_kept": {
+   "thesis_code": 1,
+   "rules": 1
+  }
+ },
+ "colon": {
+  "instances": 1,
+  "U_R_E": {
+   "before": [
+    34,
+    6292,
+    304
+   ],
+   "thesis_code": [
+    31,
+    6292,
+    202
+   ],
+   "rules": [
+    29,
+    4997,
+    173
+   ]
+  },
+  "settled": {
+   "thesis_code": 0,
+   "rules": 0
+  },
+  "fixed_reasons": {
+   "thesis_code": 304,
+   "rules": 307
+  },
+  "optimum_kept": {
+   "thesis_code": 1,
+   "rules": 1
+  }
+ },
+ "kidney": {
+  "instances": 1,
+  "U_R_E": {
+   "before": [
+    57,
+    6683,
+    713
+   ],
+   "thesis_code": [
+    54,
+    6683,
+    313
+   ],
+   "rules": [
+    52,
+    5685,
+    253
+   ]
+  },
+  "settled": {
+   "thesis_code": 0,
+   "rules": 0
+  },
+  "fixed_reasons": {
+   "thesis_code": 57,
+   "rules": 59
+  },
+  "optimum_kept": {
+   "thesis_code": 1,
+   "rules": 1
+  }
+ }
+}
