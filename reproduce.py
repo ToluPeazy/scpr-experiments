@@ -59,7 +59,7 @@ def call(name: str, command: str, places: dict[str, str]) -> int:
         raise SystemExit(f"  this step needs {' '.join(missing)}: add --set NAME=value (see 'python reproduce.py show {name}')")
     if words[0] == "python":
         words[0] = sys.executable
-    env = {**os.environ, "PYTHONUTF8": "1"}
+    env = {k: v for k, v in os.environ.items() if k != "PYTHONSAFEPATH"} | {"PYTHONUTF8": "1"}   # steps import neighbouring files
     return subprocess.run(words, cwd=HOME / name, env=env, check=False).returncode
 
 

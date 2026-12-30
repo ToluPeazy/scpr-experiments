@@ -1,0 +1,83 @@
+{
+ "maple": {
+  "instances": 2922,
+  "files": 12,
+  "pairs": {
+   "mean": 3.099,
+   "largest": 10
+  },
+  "reasons": {
+   "mean": 4.74,
+   "largest": 19
+  },
+  "conjunctive": {
+   "instances": 91.821,
+   "files": 55.964
+  },
+  "rule1": {
+   "instances": 94.011,
+   "files": 76.342
+  },
+  "rule2": {
+   "instances": 0.0,
+   "files": 0.0
+  },
+  "both": {
+   "instances": 94.045,
+   "files": 76.348
+  },
+  "pairs removed by rule 2": 0.121,
+  "pruned": 2.784,
+  "optimum": 2.783,
+  "pruned above": {
+   "instances": 0.137,
+   "files": 0.631,
+   "in files": 2,
+   "saving": 50.0
+  }
+ },
+ "cvc5": {
+  "instances": 25618,
+  "files": 87,
+  "pairs": {
+   "mean": 12.448,
+   "largest": 83
+  },
+  "reasons": {
+   "mean": 16.098,
+   "largest": 85
+  },
+  "conjunctive": {
+   "instances": 81.38,
+   "files": 55.287
+  },
+  "rule1": {
+   "instances": 66.043,
+   "files": 47.289
+  },
+  "rule2": {
+   "instances": 0.0,
+   "files": 0.0
+  },
+  "both": {
+   "instances": 66.067,
+   "files": 47.318
+  },
+  "pairs removed by rule 2": 0.081,
+  "own": 5.558,
+  "pruned": 5.534,
+  "optimum": 5.526,
+  "own above": {
+   "instances": 1.928,
+   "files": 8.207,
+   "in files": 54,
+   "saving": 21.4
+  },
+  "pruned above": {
+   "instances": 0.535,
+   "files": 1.229,
+   "in files": 29,
+   "saving": 25.6
+  }
+ }
+}

@@ -47,7 +47,7 @@ if __name__ == "__main__":          # needed in scripts: each solver runs in its
 
 | Path | Contents |
 |---|---|
-| `experiments/foundations/` | Small instances, size grid, reduction against presolve |
+| `experiments/foundations/` | Small instances, size grid, reduction against presolve, instances from CDCAC |
 | `experiments/enrichment/` | Four published gene lists with GO annotations |
 | `experiments/smt/` | Covering problems from CDCAC in Maple and cvc5, and four solvers on them |
 | `src/scpr/` | Instance, reduction, solvers, test of covers, runner |
