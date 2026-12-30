@@ -1,0 +1,31 @@
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+ & & \multicolumn{2}{c}{HiGHS} & \multicolumn{2}{c}{cvc5} & \multicolumn{2}{c}{Yices 2} & \multicolumn{2}{c}{Z3} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}\cmidrule(lr){9-10}
+Family & Instances & whole & reduced & whole & reduced & whole & reduced & whole & reduced \\
+\midrule
+\multicolumn{10}{l}{\emph{Program and system verification}} \\
+Heizmann & 517 & 1{,}198 & 148 & 1{,}244 & 65 & 72 & 12 & 307 & 32 \\
+UltimateAutomizer & 410 & 1{,}102 & 110 & 1{,}499 & 224 & 73 & 19 & 371 & 63 \\
+\addlinespace[3pt]
+\multicolumn{10}{l}{\emph{Termination}} \\
+LassoRanker & 1{,}554 & 1{,}092 & 36 & 1{,}487 & 44 & 77 & 13 & 376 & 21 \\
+zankl & 170 & 1{,}120 & 72 & 1{,}573 & 201 & 115 & 17 & 491 & 88 \\
+pPDA & 34 & 1{,}117 & 297 & 1{,}437 & 794 & 89 & 43 & 490 & 348 \\
+\addlinespace[3pt]
+\multicolumn{10}{l}{\emph{Proving inequalities}} \\
+meti-tarski & 66 & 3{,}747 & 3{,}446 & 2{,}929 & 2{,}479 & 110 & 97 & 802 & 626 \\
+Uncu & 33 & 1{,}122 & 599 & 2{,}148 & 1{,}417 & 88 & 72 & 616 & 516 \\
+Geogebra & 8 & 1{,}185 & 193 & 1{,}303 & 661 & 75 & 46 & 964 & 788 \\
+Economics-Mulligan & 72 & 1{,}140 & 26 & 882 & 103 & 75 & 13 & 292 & 95 \\
+\addlinespace[3pt]
+\multicolumn{10}{l}{\emph{Dynamical systems}} \\
+Sturm-MGC & 4 & 1{,}200 & 889 & 2{,}346 & 2{,}361 & 108 & 131 & 1{,}942 & 2{,}076 \\
+\addlinespace[3pt]
+\multicolumn{10}{l}{\emph{Crafted problems}} \\
+kissing & 44 & 1{,}101 & 361 & 1{,}415 & 476 & 75 & 38 & 397 & 214 \\
+hong & 10 & 1{,}072 & 9.0 & 703 & 9.0 & 50 & 9.0 & 684 & 9.0 \\
+\midrule
+All & 2{,}922 & 1{,}176 & 161 & 1{,}472 & 174 & 79 & 17 & 386 & 65 \\
+\bottomrule
+\end{tabular}

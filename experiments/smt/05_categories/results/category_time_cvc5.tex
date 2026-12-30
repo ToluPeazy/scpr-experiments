@@ -1,0 +1,36 @@
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+ & & \multicolumn{2}{c}{HiGHS} & \multicolumn{2}{c}{cvc5} & \multicolumn{2}{c}{Yices 2} & \multicolumn{2}{c}{Z3} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}\cmidrule(lr){9-10}
+Family & Instances & whole & reduced & whole & reduced & whole & reduced & whole & reduced \\
+\midrule
+\multicolumn{10}{l}{\emph{Program and system verification}} \\
+Heizmann & 12{,}757 & 1{,}458 & 555 & 5{,}962 & 1{,}511 & 182 & 68 & 2{,}073 & 449 \\
+UltimateAutomizer & 5{,}612 & 1{,}455 & 625 & 6{,}089 & 1{,}710 & 192 & 85 & 2{,}098 & 536 \\
+Pine & 616 & 3{,}730 & 3{,}573 & 15{,}797 & 13{,}479 & 271 & 321 & 5{,}209 & 4{,}122 \\
+hycomp & 994 & 3{,}682 & 3{,}313 & 26{,}528 & 19{,}891 & 379 & 366 & 7{,}985 & 5{,}171 \\
+\addlinespace[3pt]
+\multicolumn{10}{l}{\emph{Termination}} \\
+LassoRanker & 32 & 1{,}169 & 84 & 1{,}795 & 170 & 80 & 20 & 545 & 199 \\
+zankl & 3{,}065 & 1{,}681 & 941 & 8{,}182 & 4{,}032 & 202 & 123 & 2{,}757 & 1{,}214 \\
+pPDA & 1{,}352 & 1{,}279 & 305 & 4{,}659 & 752 & 195 & 44 & 1{,}489 & 208 \\
+\addlinespace[3pt]
+\multicolumn{10}{l}{\emph{Proving inequalities}} \\
+meti-tarski & 24 & 2{,}544 & 770 & 8{,}249 & 2{,}111 & 218 & 109 & 3{,}685 & 1{,}149 \\
+Uncu & 1{,}071 & 4{,}433 & 4{,}348 & 133{,}173 & 128{,}796 & 865 & 1{,}036 & 16{,}371 & 14{,}593 \\
+Geogebra & 895 & 3{,}140 & 2{,}681 & 8{,}797 & 6{,}201 & 189 & 165 & 2{,}684 & 1{,}775 \\
+Economics-Mulligan & 1{,}723 & 2{,}282 & 1{,}831 & 10{,}361 & 7{,}413 & 205 & 179 & 3{,}127 & 2{,}217 \\
+\addlinespace[3pt]
+\multicolumn{10}{l}{\emph{Dynamical systems}} \\
+Sturm-MBO & 2 & 4{,}676 & 4{,}744 & 66{,}022 & 64{,}960 & 880 & 1{,}086 & 15{,}763 & 14{,}665 \\
+Sturm-MGC & 147 & 3{,}527 & 3{,}311 & 18{,}533 & 14{,}001 & 309 & 303 & 6{,}418 & 4{,}343 \\
+\addlinespace[3pt]
+\multicolumn{10}{l}{\emph{Constraint solving}} \\
+ezsmt & 15 & 1{,}261 & 423 & 3{,}357 & 1{,}140 & 127 & 60 & 1{,}257 & 572 \\
+\addlinespace[3pt]
+\multicolumn{10}{l}{\emph{Crafted problems}} \\
+kissing & 524 & 1{,}759 & 902 & 8{,}884 & 2{,}459 & 228 & 99 & 3{,}641 & 834 \\
+\midrule
+All & 28{,}829 & 1{,}827 & 1{,}061 & 12{,}275 & 7{,}983 & 224 & 139 & 3{,}058 & 1{,}478 \\
+\bottomrule
+\end{tabular}

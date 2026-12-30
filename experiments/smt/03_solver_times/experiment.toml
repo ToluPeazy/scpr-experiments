@@ -1,0 +1,36 @@
+title = "Four solvers on the Maple set, with and without the reduction"
+paper = "SMT, solver comparison"
+status = "Times provisional: shared cloud machine. To be run again on one named machine"
+question = """
+How much time does the reduction save HiGHS, cvc5, Yices 2 and Z3 on the 2,922 distinct instances of the Maple set?
+"""
+time = "about 5 minutes"
+machine = "shared two-core cloud machine"
+check = "python check.py"
+times = ["solver_s", "reduction_s", "environment", "solvers", "repeats"]
+checks = "lets each SMT solver prove the optimum of 200 instances again and makes the tables again. A few seconds."
+expect = [
+  "All four solvers agree on every optimum. The script stops if one does not.",
+  "The reduction leaves 174 of the 2,922 instances to solve.",
+  "Seconds without and with the reduction: HiGHS 3.42 and 0.46, cvc5 4.33 and 0.47, Yices 0.22 and 0.04, Z3 1.09 and 0.14. Expect other times but a similar order.",
+]
+limits = [
+  "The solvers work here as engines for the SCPR. Nothing measures whether a solver for QF_NRA gets faster when its conflicts are made smaller.",
+  "A solver process answers 50 instances and is then started again. cvc5 slows down as one process answers more of them, so one long script would overstate its time.",
+  "Nearly all of the gain comes from Rule 1.",
+]
+
+[data]
+"data/smt/maple_set.jsonl" = "made by 01_maple_set"
+
+[[steps]]
+what = "Time the four solvers under four conditions: no reduction, Rule 1, Rule 2, both"
+run = ["python run_cdcac.py --repeats 5 --out new"]
+makes = ["results/times.json"]
+timed = true
+
+[[steps]]
+what = "Make the tables"
+run = ["python make_tables.py --out new"]
+makes = ["results/cdcac.tex", "results/domains.tex"]
+timed = true

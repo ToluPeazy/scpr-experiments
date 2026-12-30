@@ -1,0 +1,37 @@
+title = "The Maple set: instances from CDCAC in Maple"
+paper = "SMT, Data; Foundations, Stage 4"
+status = "Final"
+question = """
+Which SCPR instances did the Maple implementation of CDCAC produce, how many are distinct, and are the answers that the thesis saved for them correct?
+"""
+time = "about 5 minutes"
+machine = "any; nothing is timed"
+check = "python check.py"
+checks = "counts the stored instances and reduces each one. A second."
+expect = [
+  "10,855 instances from 12 benchmark files. 2,922 are distinct within their file, counting equal U, R and E once.",
+  "Rules 1 and 2 settle 2,748 of the 2,922.",
+  "The saved answers of the integer program and SAT are optimal. checked.tex gives the share for the other solvers.",
+]
+limits = [
+  "The steps start from the archived instances. Recording them again needs the Maple package `SMTSolvers`, which is not public.",
+  "One benchmark file for each family. How these 16 were chosen is not recorded. Four gave no instances: Pine, hycomp, Sturm-MBO and ezsmt.",
+  "Distinct means that U, R and E are not all equal. Another definition gives another count.",
+]
+
+[places]
+ARCHIVE = "the unpacked folder `SCPR_Supplementary_Materials` of https://doi.org/10.5281/zenodo.15326494"
+
+[data]
+"data/smt/benchmarks.csv" = "the 16 files of the 2024 SMT-LIB release that were tried, and the family of each"
+"data/smt/maple_set.jsonl" = "the 2,922 distinct instances, made by step 1"
+
+[[steps]]
+what = "Collect the archived instances and keep one copy of each"
+run = ["python prepare.py {ARCHIVE} --out new"]
+makes = ["../../../data/smt/maple_set.jsonl"]
+
+[[steps]]
+what = "Test the saved answers of the eight solvers"
+run = ["python recheck.py {ARCHIVE} --out new"]
+makes = ["results/checked.json", "results/checked.tex"]

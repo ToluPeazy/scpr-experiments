@@ -1,0 +1,103 @@
+diff --git a/src/theory/arith/nl/coverings/cdcac.cpp b/src/theory/arith/nl/coverings/cdcac.cpp
+index ceb4acc..116754b 100644
+--- a/src/theory/arith/nl/coverings/cdcac.cpp
++++ b/src/theory/arith/nl/coverings/cdcac.cpp
+@@ -11,6 +11,10 @@
+  * https://arxiv.org/pdf/2003.05633.pdf.
+  */
+ 
++#include <algorithm>
++#include <cstdlib>
++#include <fstream>
++
+ #include "theory/arith/nl/coverings/cdcac.h"
+ 
+ #include <algorithm>
+@@ -190,6 +194,7 @@ std::vector<CACInterval> CDCAC::getUnsatIntervals(std::size_t cur_variable)
+       }
+     }
+   }
++  d_scprRaw = res;
+   pruneRedundantIntervals(res);
+   return res;
+ }
+@@ -596,6 +601,7 @@ std::vector<CACInterval> CDCAC::getUnsatCoverImpl(std::size_t curVariable,
+                  << get_stream_variable(d_variableOrdering[curVariable])
+                  << std::endl;
+   std::vector<CACInterval> intervals = getUnsatIntervals(curVariable);
++  std::vector<CACInterval> scprAll = d_scprRaw;
+ 
+   if (TraceIsOn("cdcac"))
+   {
+@@ -662,6 +668,7 @@ std::vector<CACInterval> CDCAC::getUnsatCoverImpl(std::size_t curVariable,
+     Trace("cdcac") << "New interval: " << newInterval.d_interval << std::endl;
+     newInterval.d_origins = collectConstraints(cov);
+     intervals.emplace_back(newInterval);
++    scprAll.emplace_back(newInterval);
+     if (isProofEnabled())
+     {
+       d_proof->endRecursive(newInterval.d_id);
+@@ -704,9 +711,46 @@ std::vector<CACInterval> CDCAC::getUnsatCoverImpl(std::size_t curVariable,
+       Trace("cdcac") << "-> " << i.d_interval << std::endl;
+     }
+   }
++  dumpScpr(scprAll, collectConstraints(intervals), curVariable);
+   return intervals;
+ }
+ 
++void CDCAC::dumpScpr(const std::vector<CACInterval>& all,
++                      const std::vector<Node>& own,
++                      std::size_t curVariable) const
++{
++  static const char* path = std::getenv("SCPR_DUMP");
++  if (path == nullptr || all.empty()) return;
++  static std::ofstream out(path, std::ios::app);
++  std::vector<poly::Value> ends;
++  for (const auto& i : all)
++  {
++    if (!is_minus_infinity(get_lower(i.d_interval))) ends.emplace_back(get_lower(i.d_interval));
++    if (!is_plus_infinity(get_upper(i.d_interval))) ends.emplace_back(get_upper(i.d_interval));
++  }
++  std::sort(ends.begin(), ends.end());
++  ends.erase(std::unique(ends.begin(), ends.end()), ends.end());
++  // Cell 2j+1 is the point ends[j]; cell 2j is the open gap below it; the last cell is the gap above all.
++  auto pos = [&ends](const poly::Value& v) {
++    return static_cast<std::size_t>(std::lower_bound(ends.begin(), ends.end(), v) - ends.begin());
++  };
++  out << "{\"level\":" << curVariable << ",\"vars\":" << d_variableOrdering.size()
++      << ",\"constraints\":" << d_constraints.getConstraints().size() << ",\"cells\":" << 2 * ends.size() + 1
++      << ",\"own\":" << own.size() << ",\"E\":[";
++  bool first = true;
++  for (const auto& i : all)
++  {
++    std::size_t lo = 0, hi = 2 * ends.size();
++    if (!is_minus_infinity(get_lower(i.d_interval))) lo = 2 * pos(get_lower(i.d_interval)) + (get_lower_open(i.d_interval) ? 2 : 1);
++    if (!is_plus_infinity(get_upper(i.d_interval))) hi = 2 * pos(get_upper(i.d_interval)) + (get_upper_open(i.d_interval) ? 0 : 1);
++    out << (first ? "" : ",") << "[" << lo << "," << hi << ",[";
++    first = false;
++    for (std::size_t k = 0; k < i.d_origins.size(); ++k) out << (k ? "," : "") << i.d_origins[k].getId();
++    out << "]]";
++  }
++  out << "]}" << std::endl;
++}
++
+ std::vector<CACInterval> CDCAC::getUnsatCover(bool returnFirstInterval)
+ {
+   std::vector<CACInterval> res;
+diff --git a/src/theory/arith/nl/coverings/cdcac.h b/src/theory/arith/nl/coverings/cdcac.h
+index 3c60e9d..00efffb 100644
+--- a/src/theory/arith/nl/coverings/cdcac.h
++++ b/src/theory/arith/nl/coverings/cdcac.h
+@@ -132,6 +132,12 @@ class CDCAC : protected EnvObj
+    * interval obtained from a recursive call. The result is not (necessarily) an
+    * unsat cover, but merely a list of infeasible intervals.
+    */
++  /** SCPR dump: every interval found at the current level, before pruning. */
++  std::vector<CACInterval> d_scprRaw;
++  /** SCPR dump: write one covering problem as a line of JSON (file in SCPR_DUMP). */
++  void dumpScpr(const std::vector<CACInterval>& all,
++                const std::vector<Node>& own,
++                std::size_t curVariable) const;
+   std::vector<CACInterval> getUnsatCoverImpl(std::size_t curVariable = 0,
+                                              bool returnFirstInterval = false);
+ 

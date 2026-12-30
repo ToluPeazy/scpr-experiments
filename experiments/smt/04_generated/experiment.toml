@@ -1,0 +1,35 @@
+title = "Four solvers on larger generated instances"
+paper = "SMT, solver comparison"
+status = "Times provisional: shared cloud machine. To be run again on one named machine"
+question = """
+The CDCAC instances are small. On larger instances, does the reduction still help, and does it help an SMT solver as much as an integer programming solver?
+"""
+time = "about 40 minutes"
+machine = "shared two-core cloud machine"
+check = "python check.py"
+times = ["seconds", "environment", "solvers"]
+checks = "generates and solves the five smallest instances again and makes the table again. A few seconds."
+expect = [
+  "No two solvers prove different optima.",
+  "The reduction helps HiGHS and does little for Yices and Z3, which are faster than HiGHS here even without it.",
+]
+limits = [
+  "These instances are generated with a planted cover and a fixed share of dominated pairs. They are not CDCAC data.",
+  "Five instances for each size, and a limit of 60 seconds for each run.",
+]
+
+[data]
+"no files" = "the instances are generated from fixed seeds"
+
+[[steps]]
+what = "Generate the instances and solve each one, whole and reduced"
+run = ["python run_scaling.py --reps 5 --limit 60 --out new"]
+makes = ["results/scaling.jsonl"]
+timed = true
+note = "Safe to stop and start again: finished instances are skipped."
+
+[[steps]]
+what = "Make the table"
+run = ["python make_table.py --out new"]
+makes = ["results/scaling.tex"]
+timed = true

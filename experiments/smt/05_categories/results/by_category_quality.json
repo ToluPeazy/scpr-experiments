@@ -1,0 +1,531 @@
+{
+ "maple": {
+  "20161105-Sturm-MGC": {
+   "instances": 4,
+   "greedy": {
+    "seconds": 0.0001425330000017766,
+    "excess": 0,
+    "optimal": 4
+   },
+   "greedy_repaired": {
+    "seconds": 0.00013443700001403158,
+    "excess": 0,
+    "optimal": 4
+   },
+   "maxsat": {
+    "seconds": 1.1624112320000393,
+    "excess": 0,
+    "optimal": 4
+   }
+  },
+  "20211101-Geogebra": {
+   "instances": 8,
+   "greedy": {
+    "seconds": 0.0001233429998990232,
+    "excess": 0,
+    "optimal": 8
+   },
+   "greedy_repaired": {
+    "seconds": 0.00015047399998024957,
+    "excess": 0,
+    "optimal": 8
+   },
+   "maxsat": {
+    "seconds": 0.015348916000078816,
+    "excess": 0,
+    "optimal": 8
+   }
+  },
+  "hong": {
+   "instances": 10,
+   "greedy": {
+    "seconds": 0.00012478699997586773,
+    "excess": 0,
+    "optimal": 10
+   },
+   "greedy_repaired": {
+    "seconds": 0.00022866400001930742,
+    "excess": 0,
+    "optimal": 10
+   },
+   "maxsat": {
+    "seconds": 0.015081071000025759,
+    "excess": 0,
+    "optimal": 10
+   }
+  },
+  "20220314-Uncu": {
+   "instances": 33,
+   "greedy": {
+    "seconds": 0.0009039839999331889,
+    "excess": 0,
+    "optimal": 24,
+    "not_a_cover": 9
+   },
+   "greedy_repaired": {
+    "seconds": 0.0010048259998711728,
+    "excess": 0,
+    "optimal": 33
+   },
+   "maxsat": {
+    "seconds": 0.07305774599996084,
+    "excess": 0,
+    "optimal": 33
+   }
+  },
+  "20240407-pPDA-Chiari-Pontiggia-Winkler": {
+   "instances": 34,
+   "greedy": {
+    "seconds": 0.000857593999967321,
+    "excess": 0,
+    "optimal": 28,
+    "not_a_cover": 6
+   },
+   "greedy_repaired": {
+    "seconds": 0.0014036869999642931,
+    "excess": 0,
+    "optimal": 34
+   },
+   "maxsat": {
+    "seconds": 0.07394161300001656,
+    "excess": 0,
+    "optimal": 34
+   }
+  },
+  "kissing": {
+   "instances": 44,
+   "greedy": {
+    "seconds": 0.0012280890000511135,
+    "excess": 0,
+    "optimal": 43,
+    "not_a_cover": 1
+   },
+   "greedy_repaired": {
+    "seconds": 0.0015199459999735154,
+    "excess": 0,
+    "optimal": 44
+   },
+   "maxsat": {
+    "seconds": 0.10575463800000762,
+    "excess": 0,
+    "optimal": 44
+   }
+  },
+  "meti-tarski": {
+   "instances": 66,
+   "greedy": {
+    "seconds": 0.0025146939999842743,
+    "excess": 0,
+    "optimal": 65,
+    "not_a_cover": 1
+   },
+   "greedy_repaired": {
+    "seconds": 0.002157665999988012,
+    "excess": 0,
+    "optimal": 66
+   },
+   "maxsat": {
+    "seconds": 0.20828552899996566,
+    "excess": 0,
+    "optimal": 66
+   }
+  },
+  "20180501-Economics-Mulligan": {
+   "instances": 72,
+   "greedy": {
+    "seconds": 0.0009266459999537346,
+    "excess": 0,
+    "optimal": 59,
+    "not_a_cover": 13
+   },
+   "greedy_repaired": {
+    "seconds": 0.002106587000014315,
+    "excess": 0,
+    "optimal": 72
+   },
+   "maxsat": {
+    "seconds": 0.12434169500002668,
+    "excess": 0,
+    "optimal": 72
+   }
+  },
+  "zankl": {
+   "instances": 170,
+   "greedy": {
+    "seconds": 0.00313537100009853,
+    "excess": 0,
+    "not_a_cover": 23,
+    "optimal": 147
+   },
+   "greedy_repaired": {
+    "seconds": 0.00533439299979932,
+    "excess": 0,
+    "optimal": 170
+   },
+   "maxsat": {
+    "seconds": 0.33992927099993153,
+    "excess": 0,
+    "optimal": 170
+   }
+  },
+  "UltimateAutomizer": {
+   "instances": 410,
+   "greedy": {
+    "seconds": 0.007362242999874979,
+    "excess": 0,
+    "optimal": 363,
+    "not_a_cover": 47
+   },
+   "greedy_repaired": {
+    "seconds": 0.012060239999470923,
+    "excess": 0,
+    "optimal": 410
+   },
+   "maxsat": {
+    "seconds": 0.8081623669998805,
+    "excess": 0,
+    "optimal": 410
+   }
+  },
+  "20170501-Heizmann-UltimateInvariantSynthesis": {
+   "instances": 517,
+   "greedy": {
+    "seconds": 0.009137247000040816,
+    "excess": 0,
+    "optimal": 501,
+    "not_a_cover": 16
+   },
+   "greedy_repaired": {
+    "seconds": 0.012427041000023564,
+    "excess": 0,
+    "optimal": 517
+   },
+   "maxsat": {
+    "seconds": 1.013578914999698,
+    "excess": 0,
+    "optimal": 517
+   }
+  },
+  "LassoRanker": {
+   "instances": 1554,
+   "greedy": {
+    "seconds": 0.03856652499996471,
+    "excess": 0,
+    "optimal": 1523,
+    "not_a_cover": 31
+   },
+   "greedy_repaired": {
+    "seconds": 0.057036518999723285,
+    "excess": 0,
+    "optimal": 1554
+   },
+   "maxsat": {
+    "seconds": 4.6474327719996325,
+    "excess": 0,
+    "optimal": 1554
+   }
+  }
+ },
+ "cvc5": {
+  "20161105-Sturm-MBO": {
+   "instances": 2,
+   "greedy": {
+    "seconds": 0.0007868920001783408,
+    "excess": 0,
+    "optimal": 1,
+    "not_a_cover": 1
+   },
+   "greedy_repaired": {
+    "seconds": 0.00019107499974779785,
+    "excess": 0,
+    "optimal": 2
+   },
+   "maxsat": {
+    "seconds": 0.04444946700004948,
+    "excess": 0,
+    "optimal": 2
+   }
+  },
+  "meti-tarski": {
+   "instances": 24,
+   "greedy": {
+    "seconds": 0.0031791069986866205,
+    "excess": 0,
+    "optimal": 21,
+    "not_a_cover": 3
+   },
+   "greedy_repaired": {
+    "seconds": 0.0013229159985712613,
+    "excess": 0,
+    "optimal": 24
+   },
+   "maxsat": {
+    "seconds": 0.11470666800141771,
+    "excess": 0,
+    "optimal": 24
+   }
+  },
+  "2019-ezsmt": {
+   "instances": 15,
+   "greedy": {
+    "seconds": 0.0007068440008879406,
+    "excess": 0,
+    "optimal": 11,
+    "not_a_cover": 4
+   },
+   "greedy_repaired": {
+    "seconds": 0.0005368600013753166,
+    "excess": 0,
+    "optimal": 15
+   },
+   "maxsat": {
+    "seconds": 0.04376174999833893,
+    "excess": 0,
+    "optimal": 15
+   }
+  },
+  "20200911-Pine": {
+   "instances": 616,
+   "greedy": {
+    "seconds": 0.12422003900883283,
+    "excess": 11,
+    "larger": 11,
+    "optimal": 531,
+    "not_a_cover": 74
+   },
+   "greedy_repaired": {
+    "seconds": 0.04063226000107534,
+    "excess": 3,
+    "optimal": 613,
+    "larger": 3
+   },
+   "maxsat": {
+    "seconds": 3.8922773609756405,
+    "excess": 0,
+    "optimal": 616
+   }
+  },
+  "hycomp": {
+   "instances": 994,
+   "greedy": {
+    "seconds": 0.26662693099842727,
+    "excess": 11,
+    "optimal": 650,
+    "not_a_cover": 333,
+    "larger": 11
+   },
+   "greedy_repaired": {
+    "seconds": 0.07990220101055456,
+    "excess": 19,
+    "optimal": 975,
+    "larger": 19
+   },
+   "maxsat": {
+    "seconds": 7.382534142001532,
+    "excess": 0,
+    "optimal": 994
+   }
+  },
+  "20211101-Geogebra": {
+   "instances": 895,
+   "greedy": {
+    "seconds": 0.10024909899766499,
+    "excess": 6,
+    "optimal": 680,
+    "not_a_cover": 209,
+    "larger": 6
+   },
+   "greedy_repaired": {
+    "seconds": 0.048492240003724874,
+    "excess": 14,
+    "optimal": 881,
+    "larger": 14
+   },
+   "maxsat": {
+    "seconds": 3.844226967004033,
+    "excess": 0,
+    "optimal": 895
+   }
+  },
+  "20220314-Uncu": {
+   "instances": 1071,
+   "greedy": {
+    "seconds": 0.5805945199999769,
+    "excess": 31,
+    "optimal": 702,
+    "not_a_cover": 340,
+    "larger": 29
+   },
+   "greedy_repaired": {
+    "seconds": 0.1028484050066254,
+    "excess": 1,
+    "optimal": 1070,
+    "larger": 1
+   },
+   "maxsat": {
+    "seconds": 11.004298355014726,
+    "excess": 0,
+    "optimal": 1071
+   }
+  },
+  "20161105-Sturm-MGC": {
+   "instances": 147,
+   "greedy": {
+    "seconds": 0.05525580600001945,
+    "excess": 0,
+    "optimal": 108,
+    "not_a_cover": 39
+   },
+   "greedy_repaired": {
+    "seconds": 0.01674757499995394,
+    "excess": 0,
+    "optimal": 147
+   },
+   "maxsat": {
+    "seconds": 1.6239413990001594,
+    "excess": 0,
+    "optimal": 147
+   }
+  },
+  "kissing": {
+   "instances": 524,
+   "greedy": {
+    "seconds": 0.09416936600041481,
+    "excess": 5,
+    "optimal": 429,
+    "not_a_cover": 90,
+    "larger": 5
+   },
+   "greedy_repaired": {
+    "seconds": 0.05177069299995196,
+    "excess": 3,
+    "optimal": 521,
+    "larger": 3
+   },
+   "maxsat": {
+    "seconds": 3.764633827999859,
+    "excess": 0,
+    "optimal": 524
+   }
+  },
+  "20240407-pPDA-Chiari-Pontiggia-Winkler": {
+   "instances": 1352,
+   "greedy": {
+    "seconds": 0.04990736799993556,
+    "excess": 0,
+    "optimal": 1091,
+    "not_a_cover": 261
+   },
+   "greedy_repaired": {
+    "seconds": 0.09060635599931288,
+    "excess": 63,
+    "optimal": 1337,
+    "larger": 15
+   },
+   "maxsat": {
+    "seconds": 5.449842069000027,
+    "excess": 0,
+    "optimal": 1352
+   }
+  },
+  "20180501-Economics-Mulligan": {
+   "instances": 1723,
+   "greedy": {
+    "seconds": 0.20405055000014727,
+    "excess": 0,
+    "optimal": 1035,
+    "not_a_cover": 688
+   },
+   "greedy_repaired": {
+    "seconds": 0.11452037900065193,
+    "excess": 0,
+    "optimal": 1723
+   },
+   "maxsat": {
+    "seconds": 8.26585344500009,
+    "excess": 0,
+    "optimal": 1723
+   }
+  },
+  "zankl": {
+   "instances": 3065,
+   "greedy": {
+    "seconds": 0.266329441001119,
+    "excess": 0,
+    "optimal": 2204,
+    "not_a_cover": 861
+   },
+   "greedy_repaired": {
+    "seconds": 0.17001306900164082,
+    "excess": 3,
+    "optimal": 3062,
+    "larger": 3
+   },
+   "maxsat": {
+    "seconds": 12.52956102599967,
+    "excess": 0,
+    "optimal": 3065
+   }
+  },
+  "UltimateAutomizer": {
+   "instances": 5612,
+   "greedy": {
+    "seconds": 0.4796513510038949,
+    "excess": 0,
+    "optimal": 3795,
+    "not_a_cover": 1817
+   },
+   "greedy_repaired": {
+    "seconds": 0.4435754279968478,
+    "excess": 29,
+    "optimal": 5583,
+    "larger": 29
+   },
+   "maxsat": {
+    "seconds": 28.90061652600292,
+    "excess": 0,
+    "optimal": 5612
+   }
+  },
+  "20170501-Heizmann-UltimateInvariantSynthesis": {
+   "instances": 12757,
+   "greedy": {
+    "seconds": 0.9216409209999483,
+    "excess": 9,
+    "optimal": 8646,
+    "not_a_cover": 4102,
+    "larger": 9
+   },
+   "greedy_repaired": {
+    "seconds": 0.7797696100042231,
+    "excess": 6,
+    "optimal": 12753,
+    "larger": 4
+   },
+   "maxsat": {
+    "seconds": 50.87189367400174,
+    "excess": 0,
+    "optimal": 12757
+   }
+  },
+  "LassoRanker": {
+   "instances": 32,
+   "greedy": {
+    "seconds": 0.0007450320017596823,
+    "excess": 0,
+    "optimal": 29,
+    "not_a_cover": 3
+   },
+   "greedy_repaired": {
+    "seconds": 0.0010368349994678283,
+    "excess": 0,
+    "optimal": 32
+   },
+   "maxsat": {
+    "seconds": 0.0685308489973977,
+    "excess": 0,
+    "optimal": 32
+   }
+  }
+ }
+}
